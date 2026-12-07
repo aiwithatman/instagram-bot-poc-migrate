@@ -1,0 +1,356 @@
+[
+  {
+    "ran_at": 1781915469.054591,
+    "content_keys": [
+      "uncharted_4_facts_v1",
+      "zelda_totk_facts_v1",
+      "god_of_war_ragnarok_facts"
+    ],
+    "content_hashes": [
+      "f4352d7049c8ab72",
+      "b3a7187ba86da152",
+      "a967154a16a57134"
+    ],
+    "summaries": [
+      "Naughty Dog\u2019s treasure-hunting masterpiece \u2014 Nate\u2019s final adventure, set-piece perfection, and the best ending in gaming",
+      "Nintendo\u2019s magnum opus \u2014 Ultrahand chaos, the Depths, and the most creative game ever made. GOTY 2023.",
+      "Santa Monica Studio\u2019s Norse epic \u2014 Kratos and Atreus face the end of the world in the greatest action game of 2022."
+    ]
+  },
+  {
+    "ran_at": 1781976434.415211,
+    "content_keys": [
+      "rdr2_facts",
+      "final_fantasy_16_facts",
+      "lies_of_p_facts"
+    ],
+    "content_hashes": [
+      "28f77f17103709fe",
+      "ea308cc51187b4d5",
+      "dcb6394b10e98963"
+    ],
+    "summaries": [
+      "Rockstar\u2019s magnum opus is the most detailed game ever made. These secrets will make you want to replay it.",
+      "Square Enix\u2019s darkest FF yet \u2014 Eikon battles, Clive\u2019s revenge, and an M-Rated story that hits like a truck.",
+      "Neowiz\u2019s Pinocchio soulslike \u2014 the best non-FromSoft Souls game ever made. And it is BRUTAL."
+    ]
+  },
+  {
+    "ran_at": 1782063416.295823,
+    "content_keys": [
+      "baldurs_gate_3_facts",
+      "hogwarts_legacy_facts",
+      "alan_wake_showcase"
+    ],
+    "content_hashes": [
+      "413ae77dc3ce49fe",
+      "0410927be55c9df1",
+      "325926d0e291c85a"
+    ],
+    "summaries": [
+      "Larian\u2019s magnum opus \u2014 17,000 endings, a bear romance, and the most unhinged RPG community in gaming.",
+      "Avalanche\u2019s open-world Harry Potter RPG \u2014 the most detailed Hogwarts ever built, with secrets in every corner.",
+      ""
+    ]
+  },
+  {
+    "ran_at": 1782149357.917825,
+    "content_keys": [
+      "ghost_tsushima_facts",
+      "palworld_facts"
+    ],
+    "content_hashes": [
+      "015924394955d989",
+      "e08c80b040f5afd6"
+    ],
+    "summaries": [
+      "Sucker Punch\u2019s samurai epic is full of hidden details \u2014 from Mongol accuracy to the wind mechanic\u2019s origin.",
+      "Pokemon with guns. But also a survival game, a factory simulator, and the most controversial hit of 2024."
+    ]
+  },
+  {
+    "ran_at": 1782235502.794987,
+    "content_keys": [
+      "helldivers_2_facts",
+      "cyberpunk_2077_facts",
+      "starfield_facts"
+    ],
+    "content_hashes": [
+      "69cdbd5bf4cf69db",
+      "82c806ad28e950cb",
+      "145766e017f73c6a"
+    ],
+    "summaries": [
+      "Arrowhead\u2019s co-op shooter took over 2024 \u2014 managed democracy, friendly fire, and the most intense PvE in gaming.",
+      "From a troubled launch to the best comeback in gaming history \u2014 CDPR\u2019s Night City saga is legendary.",
+      "Bethesda\u2019s space epic \u2014 1,000 planets, NASA-punk design, and a ship builder that eats hours."
+    ]
+  },
+  {
+    "ran_at": 1782319905.076121,
+    "content_keys": [
+      "ghost_tsushima_trailer",
+      "dragons_dogma_2_facts",
+      "sekiro_facts"
+    ],
+    "content_hashes": [
+      "ca0bb47d42fd22a0",
+      "9ed3309e4a1086c0",
+      "2c1634bd1e0d69fe"
+    ],
+    "summaries": [
+      "",
+      "Capcom\u2019s open-world RPG is pure chaos \u2014 spontaneous possession, oxcart murder, and pawns that roast you constantly.",
+      "FromSoftware\u2019s parry-based masterpiece is the hardest game they ever made \u2014 and the most rewarding."
+    ]
+  },
+  {
+    "ran_at": 1782408508.240904,
+    "content_keys": [
+      "spider_man_2_facts",
+      "armored_core_6_facts"
+    ],
+    "content_hashes": [
+      "e6b337ce7b79824b",
+      "dcaf2c1b5a4a9bff"
+    ],
+    "summaries": [
+      "Insomniac\u2019s web-swinging masterpiece is packed with Marvel easter eggs and dev secrets.",
+      "FromSoftware\u2019s mecha comeback \u2014 brutal customization, wall-jumping ACs, and a story that connects to the Soulsborne univ"
+    ]
+  },
+  {
+    "ran_at": 1782669187.901432,
+    "content_keys": [
+      "rdr2_facts",
+      "god_of_war_ragnarok_facts"
+    ],
+    "content_hashes": [
+      "28f77f17103709fe",
+      "a967154a16a57134"
+    ],
+    "summaries": [
+      "Rockstar\u2019s magnum opus is the most detailed game ever made. These secrets will make you want to replay it.",
+      "Santa Monica Studio\u2019s Norse epic \u2014 Kratos and Atreus face the end of the world in the greatest action game of 2022."
+    ]
+  },
+  {
+    "ran_at": 1782753599.023247,
+    "content_keys": [
+      "uncharted_4_trailer",
+      "alan_wake_showcase"
+    ],
+    "content_hashes": [
+      "9b70b9610686c7fb",
+      "325926d0e291c85a"
+    ],
+    "summaries": [
+      "",
+      ""
+    ]
+  },
+  {
+    "ran_at": 1783358716.342934,
+    "content_keys": [
+      "alan_wake_showcase"
+    ],
+    "content_hashes": [
+      "325926d0e291c85a"
+    ],
+    "summaries": [
+      ""
+    ]
+  },
+  {
+    "ran_at": 1783534848.705232,
+    "content_keys": [
+      "ghost_tsushima_trailer"
+    ],
+    "content_hashes": [
+      "ca0bb47d42fd22a0"
+    ],
+    "summaries": [
+      ""
+    ]
+  },
+  {
+    "ran_at": 1784053323.02494,
+    "content_keys": [
+      "alan_wake_showcase"
+    ],
+    "content_hashes": [
+      "325926d0e291c85a"
+    ],
+    "summaries": [
+      ""
+    ]
+  },
+  {
+    "ran_at": 1784140080.727618,
+    "content_keys": [
+      "uncharted_4_trailer"
+    ],
+    "content_hashes": [
+      "9b70b9610686c7fb"
+    ],
+    "summaries": [
+      ""
+    ]
+  },
+  {
+    "ran_at": 1784741804.785919,
+    "content_keys": [
+      "alan_wake_showcase"
+    ],
+    "content_hashes": [
+      "325926d0e291c85a"
+    ],
+    "summaries": [
+      ""
+    ]
+  },
+  {
+    "ran_at": 1784826201.264302,
+    "content_keys": [
+      "rdr2_trailer"
+    ],
+    "content_hashes": [
+      "4db113d19343c91e"
+    ],
+    "summaries": [
+      ""
+    ]
+  },
+  {
+    "ran_at": 1785172367.953766,
+    "content_keys": [
+      "spiderman_2_trailer"
+    ],
+    "content_hashes": [
+      "478611e23d5fbbbd"
+    ],
+    "summaries": [
+      ""
+    ]
+  },
+  {
+    "ran_at": 1785522251.817876,
+    "content_keys": [
+      "witcher_3_trailer"
+    ],
+    "content_hashes": [
+      "01a4e90e04dce4e1"
+    ],
+    "summaries": [
+      ""
+    ]
+  },
+  {
+    "ran_at": 1788025946.334256,
+    "content_keys": [
+      "ghost_tsushima_trailer"
+    ],
+    "content_hashes": [
+      "ca0bb47d42fd22a0"
+    ],
+    "summaries": [
+      ""
+    ]
+  },
+  {
+    "ran_at": 1788631136.82578,
+    "content_keys": [
+      "spiderman_2_trailer"
+    ],
+    "content_hashes": [
+      "478611e23d5fbbbd"
+    ],
+    "summaries": [
+      ""
+    ]
+  },
+  {
+    "ran_at": 1789151280.689095,
+    "content_keys": [
+      "rdr2_trailer"
+    ],
+    "content_hashes": [
+      "4db113d19343c91e"
+    ],
+    "summaries": [
+      ""
+    ]
+  },
+  {
+    "ran_at": 1789493769.781333,
+    "content_keys": [
+      "witcher_3_trailer"
+    ],
+    "content_hashes": [
+      "01a4e90e04dce4e1"
+    ],
+    "summaries": [
+      ""
+    ]
+  },
+  {
+    "ran_at": 1790617085.594623,
+    "content_keys": [
+      "ghost_tsushima_trailer"
+    ],
+    "content_hashes": [
+      "ca0bb47d42fd22a0"
+    ],
+    "summaries": [
+      ""
+    ]
+  },
+  {
+    "ran_at": 1791738030.207569,
+    "content_keys": [
+      "uncharted_4_trailer"
+    ],
+    "content_hashes": [
+      "9b70b9610686c7fb"
+    ],
+    "summaries": [
+      ""
+    ]
+  },
+  {
+    "ran_at": 1791829008.816729,
+    "content_keys": [
+      "rdr2_trailer"
+    ],
+    "content_hashes": [
+      "4db113d19343c91e"
+    ],
+    "summaries": [
+      ""
+    ]
+  },
+  {
+    "ran_at": 1792774630.91845,
+    "content_keys": [
+      "spiderman_2_trailer"
+    ],
+    "content_hashes": [
+      "478611e23d5fbbbd"
+    ],
+    "summaries": [
+      ""
+    ]
+  },
+  {
+    "ran_at": 1794332154.582605,
+    "content_keys": [
+      "ghost_tsushima_trailer"
+    ],
+    "content_hashes": [
+      "ca0bb47d42fd22a0"
+    ],
+    "summaries": [
+      ""
+    ]
+  }
+]

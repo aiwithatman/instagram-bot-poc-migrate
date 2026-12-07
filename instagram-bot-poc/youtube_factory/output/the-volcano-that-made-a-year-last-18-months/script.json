@@ -1,0 +1,37 @@
+{
+  "title": "The Year The World Froze",
+  "hook": "Imagine a year where summer never arrives. Where crops fail, famine spreads, and the sun shines with a strange, weak glow. This was not a nightmare, but a terrifying reality for millions, caused by a single, catastrophic event.",
+  "scenes": [
+    {
+      "narration": "On April 10, 1815, Mount Tambora, on the island of Sumbawa, exploded with unprecedented force. It was the most powerful volcanic eruption in recorded human history. Ash plumes shot over 25 miles into the atmosphere, plunging the surrounding region into complete darkness for days. The sound was heard thousands of miles away.",
+      "visual": "Low-angle shot, dark, reddish sky, towering ash cloud dominating the frame, lightning flashing within.",
+      "stock": "volcano tambora eruption, volcanic lightning, sumbawa island, ash cloud"
+    },
+    {
+      "narration": "Millions of tons of sulfur dioxide gas, ejected high above the clouds, began to circulate globally. This invisible veil reflected sunlight back into space, initiating a dramatic and widespread cooling effect. The very sky darkened, creating eerie twilight conditions even at midday across continents.",
+      "visual": "Wide shot, desolate landscape under a dim, sickly yellow-orange sky, sun barely visible as a hazy disc.",
+      "stock": "volcano volcanic haze, global cooling, dim sun, atmospheric dust"
+    },
+    {
+      "narration": "The year 1816 became known as 'The Year Without a Summer' across the Northern Hemisphere. Frost and snow occurred in June and July. Crops failed from New England to Ireland. Rivers froze in Pennsylvania during August. This unprecedented cold plunge triggered widespread agricultural devastation and panic.",
+      "visual": "Medium shot, frost-covered fields in what should be summer, a lone farmer staring at withered plants.",
+      "stock": "volcano 1816 summer frost, crop failure, frozen fields, famine"
+    },
+    {
+      "narration": "Famine gripped nations as food supplies dwindled and prices skyrocketed. People ate wild berries, roots, and even desperate substitutes like sawdust. The resulting malnutrition weakened populations, paving the way for devastating outbreaks of typhus and cholera. Millions faced starvation and disease in the wake of the cold.",
+      "visual": "Close-up, gaunt faces of people huddled together, expressions of despair, a small fire struggling in the background.",
+      "stock": "volcano 19th century famine, historical typhus, cholera outbreak, starving people"
+    },
+    {
+      "narration": "The endless, gloomy weather trapped many indoors, sparking unexpected creative outbursts. In Switzerland, Lord Byron, Mary Shelley, and others gathered, telling ghost stories. This dark inspiration directly led to Shelley's iconic novel, Frankenstein. The chilling year influenced art, literature, and even scientific thought for decades to come.",
+      "visual": "Interior shot, candlelit room, figures silhouetted against a window showing stormy weather, quill and paper on a table.",
+      "stock": "volcano 19th century writing, dark academia, rainy window, mary shelley"
+    },
+    {
+      "narration": "The global climate disruption lasted well into 1817, with abnormal weather patterns persisting. It took years for agricultural systems to fully recover and for populations to rebuild. Tambora\u2019s eruption dramatically reshaped global weather, societies, and even artistic expression, proving the immense power of our planet.",
+      "visual": "High-angle shot, lush green fields slowly returning to life, distant mountains under a clearer sky, small village in the foreground.",
+      "stock": "volcano agricultural recovery, historical village, green fields, clear sky"
+    }
+  ],
+  "outro": "This single volcano plunged the world into an extended winter, reshaping human history. The ripple effects of its eruption lasted for years, a stark reminder of Earth's raw power. Subscribe for more facts."
+}

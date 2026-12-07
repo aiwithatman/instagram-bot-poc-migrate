@@ -1,0 +1,23 @@
+{
+  "title": "The Voynich Manuscript: The Book No One Can Read",
+  "hook": "An ancient book, written in a language that doesn't exist.",
+  "scenes": [
+    {
+      "narration": "The Voynich Manuscript is a mysterious book from the 15th century.",
+      "stock": "ancient mysterious book, old parchment, vellum manuscript",
+      "visual": "a close up of old yellowed parchment with strange writing"
+    },
+    {
+      "narration": "It is filled with strange plants, astronomical charts, and naked figures.",
+      "stock": "botanical drawings, medieval astronomy, strange sketches",
+      "visual": "medieval scientific drawings of plants and stars"
+    },
+    {
+      "narration": "For centuries, the world's best codebreakers have tried to crack it.",
+      "stock": "cryptography, cipher, old library, scholar reading",
+      "visual": "a scholar studying an old book in a dim library"
+    }
+  ],
+  "outro": "Is it a hoax, or a lost language? You decide.",
+  "hook_card": "THE UNREADABLE BOOK"
+}

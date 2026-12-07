@@ -1,0 +1,81 @@
+name: Instagram Bot Daily Batches
+
+on:
+  schedule:
+    - cron: '0 2 * * *'   # Morning: 2:00 AM UTC (7:30 AM IST)
+    - cron: '0 7 * * *'   # Afternoon: 7:00 AM UTC (12:30 PM IST)
+    - cron: '0 12 * * *'  # Evening: 12:00 PM UTC (5:30 PM IST)
+    - cron: '0 16 * * *'  # Late: 4:00 PM UTC (9:30 PM IST)
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: 'Batch slot to run'
+        required: true
+        default: 'evening'
+        type: choice
+        options:
+          - morning
+          - afternoon
+          - evening
+          - late
+
+jobs:
+  run-batch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install system dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+
+      - name: Install Python dependencies
+        run: |
+          cd instagram-bot-poc
+          pip install -r requirements.txt
+
+      - name: Determine slot
+        id: slot
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "slot=${{ github.event.inputs.slot }}" >> $GITHUB_OUTPUT
+          else
+            HOUR=$(date -u +%H)
+            if [ "$HOUR" = "02" ]; then echo "slot=morning" >> $GITHUB_OUTPUT
+            elif [ "$HOUR" = "07" ]; then echo "slot=afternoon" >> $GITHUB_OUTPUT
+            elif [ "$HOUR" = "12" ]; then echo "slot=evening" >> $GITHUB_OUTPUT
+            elif [ "$HOUR" = "16" ]; then echo "slot=late" >> $GITHUB_OUTPUT
+            else echo "slot=evening" >> $GITHUB_OUTPUT
+            fi
+          fi
+
+      - name: Run Instagram Bot Batch
+        env:
+          META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          GRAPH_API_VERSION: v22.0
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          IMGBB_API_KEY: ${{ secrets.IMGBB_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: |
+          cd instagram-bot-poc
+          python scripts/run_daily_batch.py ${{ steps.slot.outputs.slot }} --no-delay
+        timeout-minutes: 90
+
+      - name: Upload logs
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: batch-logs-${{ steps.slot.outputs.slot }}
+          path: instagram-bot-poc/logs/
+          retention-days: 7

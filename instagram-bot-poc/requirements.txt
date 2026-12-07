@@ -1,0 +1,11 @@
+instagrapi>=3.2.7
+yt-dlp>=2026.8.19
+python-dotenv>=1.2.4
+Pillow>=13.0.0
+imageio-ffmpeg>=0.6.0
+opencv-python-headless>=5.0.0.93
+requests>=2.34.2
+google-genai>=3.6.1
+edge-tts>=7.3.1
+moviepy>=2.2.1
+imageio>=2.37.3

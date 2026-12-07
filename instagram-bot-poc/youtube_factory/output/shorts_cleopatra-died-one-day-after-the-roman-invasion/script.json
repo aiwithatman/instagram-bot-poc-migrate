@@ -1,0 +1,22 @@
+{
+  "title": "Cleopatra's Final Days",
+  "hook": "Cleopatra's legendary reign ended not with a slow decline, but in a brutal sprint. Just days after Roman legions stormed Alexandria, the last pharaoh of Egypt was gone.",
+  "scenes": [
+    {
+      "narration": "Roman forces pour into Alexandria. Mark Antony, defeated, takes his own life. The city falls swiftly, sealing Egypt's fate. Cleopatra witnesses the collapse of her world.",
+      "visual": "Low-angle shot of Roman legionaries marching through a grand city gate, dust rising, late afternoon sun casting long shadows.",
+      "stock": "cleopatra roman legionaries, alexandria city gate, ancient war, roman conquest, mark anton"
+    },
+    {
+      "narration": "Captured, Cleopatra faces Octavian, her conqueror. She tries to negotiate, but her fate is clear. She will be paraded as a trophy in Rome, stripped of all dignity.",
+      "visual": "Medium close-up on Cleopatra's face, strong side lighting, regal but defiant expression, slightly worn. Glimpse of Roman guards in background.",
+      "stock": "cleopatra portrait, roman general, ancient egyptian queen, ptolemaic ruler, octavian bust"
+    },
+    {
+      "narration": "Eleven days after the invasion, Cleopatra makes her choice. Rather than humiliation, she chooses death. Her reign, and three centuries of Ptolemaic rule, vanish forever in Alexandria.",
+      "visual": "Overhead shot looking down into a dimly lit chamber, a lone figure (Cleopatra) lies still on a large bed or couch, a small basket nearby.",
+      "stock": "ancient egyptian chamber, cleopatra death, asp, ptolemaic dynasty, last pharaoh"
+    }
+  ],
+  "outro": "A queen's final defiant act. The ancient world was forever changed. Subscribe for more facts."
+}

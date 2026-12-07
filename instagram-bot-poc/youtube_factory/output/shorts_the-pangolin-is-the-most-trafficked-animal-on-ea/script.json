@@ -1,0 +1,22 @@
+{
+  "title": "The Most Trafficked Animal",
+  "hook": "Over one million pangolins have been stolen from the wild in the past decade. This makes them the most illegally trafficked mammal on Earth.",
+  "scenes": [
+    {
+      "narration": "They curl into an impenetrable ball of hard keratin scales. This natural armor protects them from lions, but it makes them completely helpless against human poachers.",
+      "visual": "Low angle close-up of a curled pangolin on dark soil illuminated by moonlight",
+      "stock": "['pangolin', 'scales', 'animal']"
+    },
+    {
+      "narration": "Their scales are made of keratin, the exact same protein found in human fingernails. Despite zero medical value, black market traders sell them for traditional medicines.",
+      "visual": "Macro shot of overlapping armor scales under harsh studio lighting",
+      "stock": "pangolin ['keratin', 'texture', 'scales']"
+    },
+    {
+      "narration": "When smugglers tear them away from their forest homes, they suffer from extreme stress and dehydration. Most victims die long before reaching their final destination.",
+      "visual": "Wide static shot of misty dense jungle under an overcast sky",
+      "stock": "pangolin ['jungle', 'forest', 'nature']"
+    }
+  ],
+  "outro": "Help protect endangered species today and subscribe for more facts."
+}

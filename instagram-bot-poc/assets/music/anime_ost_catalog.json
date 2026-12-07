@@ -1,0 +1,734 @@
+{
+  "anime_ost": [
+    {
+      "track_id": "-4CiLvDjUBw",
+      "anime": "One Piece",
+      "title": "Hope",
+      "file": "-4CiLvDjUBw.mp3",
+      "mood": "anime_ost"
+    },
+    {
+      "track_id": "0Wj7NxZJCGc",
+      "anime": "Bleach",
+      "title": "Low of Solitariness",
+      "file": "0Wj7NxZJCGc.mp3",
+      "mood": "anime_ost"
+    },
+    {
+      "track_id": "1d7bReuPpuo",
+      "anime": "Unknown",
+      "title": "1d7bReuPpuo",
+      "file": "1d7bReuPpuo.mp3",
+      "mood": "anime_ost"
+    },
+    {
+      "track_id": "1WkAExuaZR4",
+      "anime": "Bleach",
+      "title": "Number One",
+      "file": "1WkAExuaZR4.mp3",
+      "mood": "anime_ost"
+    },
+    {
+      "track_id": "2s_m77IXbYk",
+      "anime": "Unknown",
+      "title": "2s_m77IXbYk",
+      "file": "2s_m77IXbYk.mp3",
+      "mood": "anime_ost"
+    },
+    {
+      "track_id": "3tmnDTond0A",
+      "anime": "Unknown",
+      "title": "3tmnDTond0A",
+      "file": "3tmnDTond0A.mp3",
+      "mood": "anime_ost"
+    },
+    {
+      "track_id": "5ixZf5-LLek",
+      "anime": "Unknown",
+      "title": "5ixZf5-LLek",
+      "file": "5ixZf5-LLek.mp3",
+      "mood": "anime_ost"
+    },
+    {
+      "track_id": "5S1kagVOCvk",
+      "anime": "Unknown",
+      "title": "5S1kagVOCvk",
+      "file": "5S1kagVOCvk.mp3",
+      "mood": "anime_ost"
+    },
+    {
+      "track_id": "5wtbV8mbymY",
+      "anime": "Unknown",
+      "title": "5wtbV8mbymY",
+      "file": "5wtbV8mbymY.mp3",
+      "mood": "anime_ost"
+    },
+    {
+      "track_id": "9A9IbGlkkiU",
+      "anime": "Unknown",
+      "title": "9A9IbGlkkiU",
+      "file": "9A9IbGlkkiU.mp3",
+      "mood": "anime_ost"
+    },
+    {
+      "track_id": "9gBTKiVqprE",
+      "anime": "Unknown",
+      "title": "9gBTKiVqprE",
+      "file": "9gBTKiVqprE.mp3",
+      "mood": "anime_ost"
+    },
+    {
+      "track_id": "_fzmBdVxqNM",
+      "anime": "Unknown",
+      "title": "_fzmBdVxqNM",
+      "file": "_fzmBdVxqNM.mp3",
+      "mood": "anime_ost"
+    },
+    {
+      "track_id": "_gOet6kQH5g",
+      "anime": "Unknown",
+      "title": "_gOet6kQH5g",
+      "file": "_gOet6kQH5g.mp3",
+      "mood": "anime_ost"
+    },
+    {
+      "track_id": "a727SZcZieE",
+      "anime": "Unknown",
+      "title": "a727SZcZieE",
+      "file": "a727SZcZieE.mp3",
+      "mood": "anime_ost"
+    },
+    {
+      "track_id": "bfW6dzCFy2A",
+      "anime": "Unknown",
+      "title": "bfW6dzCFy2A",
+      "file": "bfW6dzCFy2A.mp3",
+      "mood": "anime_ost"
+    },
+    {
+      "track_id": "BgARtcQvLPc",
+      "anime": "Unknown",
+      "title": "BgARtcQvLPc",
+      "file": "BgARtcQvLPc.mp3",
+      "mood": "anime_ost"
+    },
+    {
+      "track_id": "bJXw7rMQJuM",
+      "anime": "Unknown",
+      "title": "bJXw7rMQJuM",
+      "file": "bJXw7rMQJuM.mp3",
+      "mood": "anime_ost"
+    },
+    {
+      "track_id": "DJLCv5t_w-A",
+      "anime": "Unknown",
+      "title": "DJLCv5t_w-A",
+      "file": "DJLCv5t_w-A.mp3",
+      "mood": "anime_ost"
+    },
+    {
+      "track_id": "f1-44XedmJo",
+      "anime": "Unknown",
+      "title": "f1-44XedmJo",
+      "file": "f1-44XedmJo.mp3",
+      "mood": "anime_ost"
+    },
+    {
+      "track_id": "FoQmh4ZKwGA",
+      "anime": "Unknown",
+      "title": "FoQmh4ZKwGA",
+      "file": "FoQmh4ZKwGA.mp3",
+      "mood": "anime_ost"
+    },
+    {
+      "track_id": "GdmpZiWnKPs",
+      "anime": "Unknown",
+      "title": "GdmpZiWnKPs",
+      "file": "GdmpZiWnKPs.mp3",
+      "mood": "anime_ost"
+    },
+    {
+      "track_id": "GrQN-zcuPEU",
+      "anime": "Unknown",
+      "title": "GrQN-zcuPEU",
+      "file": "GrQN-zcuPEU.mp3",
+      "mood": "anime_ost"
+    },
+    {
+      "track_id": "gtl5jAC3AMU",
+      "anime": "Unknown",
+      "title": "gtl5jAC3AMU",
+      "file": "gtl5jAC3AMU.mp3",
+      "mood": "anime_ost"
+    },
+    {
+      "track_id": "IvxHjs-gjB8",
+      "anime": "Unknown",
+      "title": "IvxHjs-gjB8",
+      "file": "IvxHjs-gjB8.mp3",
+      "mood": "anime_ost"
+    },
+    {
+      "track_id": "jIrFOvKYWoI",
+      "anime": "Unknown",
+      "title": "jIrFOvKYWoI",
+      "file": "jIrFOvKYWoI.mp3",
+      "mood": "anime_ost"
+    },
+    {
+      "track_id": "JOHNtL9HhTE",
+      "anime": "Unknown",
+      "title": "JOHNtL9HhTE",
+      "file": "JOHNtL9HhTE.mp3",
+      "mood": "anime_ost"
+    },
+    {
+      "track_id": "Kk60F8a7-Jw",
+      "anime": "Unknown",
+      "title": "Kk60F8a7-Jw",
+      "file": "Kk60F8a7-Jw.mp3",
+      "mood": "anime_ost"
+    },
+    {
+      "track_id": "mb38wu1qKdw",
+      "anime": "Unknown",
+      "title": "mb38wu1qKdw",
+      "file": "mb38wu1qKdw.mp3",
+      "mood": "anime_ost"
+    },
+    {
+      "track_id": "nD75jDhdngY",
+      "anime": "Unknown",
+      "title": "nD75jDhdngY",
+      "file": "nD75jDhdngY.mp3",
+      "mood": "anime_ost"
+    },
+    {
+      "track_id": "oVG_A4dPF9Y",
+      "anime": "Unknown",
+      "title": "oVG_A4dPF9Y",
+      "file": "oVG_A4dPF9Y.mp3",
+      "mood": "anime_ost"
+    },
+    {
+      "track_id": "ovpYKG2qioE",
+      "anime": "Unknown",
+      "title": "ovpYKG2qioE",
+      "file": "ovpYKG2qioE.mp3",
+      "mood": "anime_ost"
+    },
+    {
+      "track_id": "PpR5KKjZlZU",
+      "anime": "Unknown",
+      "title": "PpR5KKjZlZU",
+      "file": "PpR5KKjZlZU.mp3",
+      "mood": "anime_ost"
+    },
+    {
+      "track_id": "Pu0KVQ6zIKM",
+      "anime": "Unknown",
+      "title": "Pu0KVQ6zIKM",
+      "file": "Pu0KVQ6zIKM.mp3",
+      "mood": "anime_ost"
+    },
+    {
+      "track_id": "Q2aM5btBLVU",
+      "anime": "Unknown",
+      "title": "Q2aM5btBLVU",
+      "file": "Q2aM5btBLVU.mp3",
+      "mood": "anime_ost"
+    },
+    {
+      "track_id": "qmFP0CvaJz4",
+      "anime": "Unknown",
+      "title": "qmFP0CvaJz4",
+      "file": "qmFP0CvaJz4.mp3",
+      "mood": "anime_ost"
+    },
+    {
+      "track_id": "Qt7qNmkzhC4",
+      "anime": "Unknown",
+      "title": "Qt7qNmkzhC4",
+      "file": "Qt7qNmkzhC4.mp3",
+      "mood": "anime_ost"
+    },
+    {
+      "track_id": "R-HG7__GW_g",
+      "anime": "Unknown",
+      "title": "R-HG7__GW_g",
+      "file": "R-HG7__GW_g.mp3",
+      "mood": "anime_ost"
+    },
+    {
+      "track_id": "rfC3wkZ43Jg",
+      "anime": "Unknown",
+      "title": "rfC3wkZ43Jg",
+      "file": "rfC3wkZ43Jg.mp3",
+      "mood": "anime_ost"
+    },
+    {
+      "track_id": "rtAzAcMztH8",
+      "anime": "Unknown",
+      "title": "rtAzAcMztH8",
+      "file": "rtAzAcMztH8.mp3",
+      "mood": "anime_ost"
+    },
+    {
+      "track_id": "Sqya5izkmZg",
+      "anime": "Unknown",
+      "title": "Sqya5izkmZg",
+      "file": "Sqya5izkmZg.mp3",
+      "mood": "anime_ost"
+    },
+    {
+      "track_id": "SRX7SE_SRkc",
+      "anime": "Unknown",
+      "title": "SRX7SE_SRkc",
+      "file": "SRX7SE_SRkc.mp3",
+      "mood": "anime_ost"
+    },
+    {
+      "track_id": "SZn0ml1v3YE",
+      "anime": "Unknown",
+      "title": "SZn0ml1v3YE",
+      "file": "SZn0ml1v3YE.mp3",
+      "mood": "anime_ost"
+    },
+    {
+      "track_id": "u1RSQIVHTLg",
+      "anime": "Unknown",
+      "title": "u1RSQIVHTLg",
+      "file": "u1RSQIVHTLg.mp3",
+      "mood": "anime_ost"
+    },
+    {
+      "track_id": "U_vI4U1q8eU",
+      "anime": "Unknown",
+      "title": "U_vI4U1q8eU",
+      "file": "U_vI4U1q8eU.mp3",
+      "mood": "anime_ost"
+    },
+    {
+      "track_id": "UJMzv6K7WCc",
+      "anime": "Unknown",
+      "title": "UJMzv6K7WCc",
+      "file": "UJMzv6K7WCc.mp3",
+      "mood": "anime_ost"
+    },
+    {
+      "track_id": "UkxHkLqMl3w",
+      "anime": "Unknown",
+      "title": "UkxHkLqMl3w",
+      "file": "UkxHkLqMl3w.mp3",
+      "mood": "anime_ost"
+    },
+    {
+      "track_id": "VAKddGJOfBo",
+      "anime": "Unknown",
+      "title": "VAKddGJOfBo",
+      "file": "VAKddGJOfBo.mp3",
+      "mood": "anime_ost"
+    },
+    {
+      "track_id": "Ve_kccRx50w",
+      "anime": "Unknown",
+      "title": "Ve_kccRx50w",
+      "file": "Ve_kccRx50w.mp3",
+      "mood": "anime_ost"
+    },
+    {
+      "track_id": "WWc4HxnU5h4",
+      "anime": "Unknown",
+      "title": "WWc4HxnU5h4",
+      "file": "WWc4HxnU5h4.mp3",
+      "mood": "anime_ost"
+    },
+    {
+      "track_id": "x9f2Zv_7N6E",
+      "anime": "Unknown",
+      "title": "x9f2Zv_7N6E",
+      "file": "x9f2Zv_7N6E.mp3",
+      "mood": "anime_ost"
+    },
+    {
+      "track_id": "XNo1URUjZks",
+      "anime": "Unknown",
+      "title": "XNo1URUjZks",
+      "file": "XNo1URUjZks.mp3",
+      "mood": "anime_ost"
+    },
+    {
+      "track_id": "yCLAMsruzkA",
+      "anime": "Unknown",
+      "title": "yCLAMsruzkA",
+      "file": "yCLAMsruzkA.mp3",
+      "mood": "anime_ost"
+    },
+    {
+      "track_id": "ylssgHLVZaE",
+      "anime": "Unknown",
+      "title": "ylssgHLVZaE",
+      "file": "ylssgHLVZaE.mp3",
+      "mood": "anime_ost"
+    },
+    {
+      "track_id": "Z8yauXdFfWM",
+      "anime": "Unknown",
+      "title": "Z8yauXdFfWM",
+      "file": "Z8yauXdFfWM.mp3",
+      "mood": "anime_ost"
+    },
+    {
+      "track_id": "zceZDwU8b3M",
+      "anime": "Unknown",
+      "title": "zceZDwU8b3M",
+      "file": "zceZDwU8b3M.mp3",
+      "mood": "anime_ost"
+    },
+    {
+      "track_id": "zkPZkup8yhY",
+      "anime": "Unknown",
+      "title": "zkPZkup8yhY",
+      "file": "zkPZkup8yhY.mp3",
+      "mood": "anime_ost"
+    }
+  ],
+  "phonk": [
+    {
+      "track_id": "-LnX3w6ng7o",
+      "title": "-LnX3w6ng7o",
+      "file": "-LnX3w6ng7o.mp3",
+      "mood": "phonk"
+    },
+    {
+      "track_id": "0lJrAPXdk-k",
+      "title": "0lJrAPXdk-k",
+      "file": "0lJrAPXdk-k.mp3",
+      "mood": "phonk"
+    },
+    {
+      "track_id": "1ZR5llDf0Wk",
+      "title": "1ZR5llDf0Wk",
+      "file": "1ZR5llDf0Wk.mp3",
+      "mood": "phonk"
+    },
+    {
+      "track_id": "2mNXDAb8t7U",
+      "title": "2mNXDAb8t7U",
+      "file": "2mNXDAb8t7U.mp3",
+      "mood": "phonk"
+    },
+    {
+      "track_id": "3iiX6FyCk20",
+      "title": "3iiX6FyCk20",
+      "file": "3iiX6FyCk20.mp3",
+      "mood": "phonk"
+    },
+    {
+      "track_id": "5BeAzlq80Bw",
+      "title": "5BeAzlq80Bw",
+      "file": "5BeAzlq80Bw.mp3",
+      "mood": "phonk"
+    },
+    {
+      "track_id": "6eFqrm5smfo",
+      "title": "6eFqrm5smfo",
+      "file": "6eFqrm5smfo.mp3",
+      "mood": "phonk"
+    },
+    {
+      "track_id": "8-yws_hOfko",
+      "title": "8-yws_hOfko",
+      "file": "8-yws_hOfko.mp3",
+      "mood": "phonk"
+    },
+    {
+      "track_id": "_xUxFLEP6gc",
+      "title": "_xUxFLEP6gc",
+      "file": "_xUxFLEP6gc.mp3",
+      "mood": "phonk"
+    },
+    {
+      "track_id": "AFxOpftEJg8",
+      "title": "AFxOpftEJg8",
+      "file": "AFxOpftEJg8.mp3",
+      "mood": "phonk"
+    },
+    {
+      "track_id": "BK3bScWvb-M",
+      "title": "BK3bScWvb-M",
+      "file": "BK3bScWvb-M.mp3",
+      "mood": "phonk"
+    },
+    {
+      "track_id": "dAce9MYTSvk",
+      "title": "dAce9MYTSvk",
+      "file": "dAce9MYTSvk.mp3",
+      "mood": "phonk"
+    },
+    {
+      "track_id": "ekycIN4tHbw",
+      "title": "ekycIN4tHbw",
+      "file": "ekycIN4tHbw.mp3",
+      "mood": "phonk"
+    },
+    {
+      "track_id": "Elohmo6jbBM",
+      "title": "Elohmo6jbBM",
+      "file": "Elohmo6jbBM.mp3",
+      "mood": "phonk"
+    },
+    {
+      "track_id": "EVh5Jt0YGWo",
+      "title": "EVh5Jt0YGWo",
+      "file": "EVh5Jt0YGWo.mp3",
+      "mood": "phonk"
+    },
+    {
+      "track_id": "EvmCMLkOEKA",
+      "title": "EvmCMLkOEKA",
+      "file": "EvmCMLkOEKA.mp3",
+      "mood": "phonk"
+    },
+    {
+      "track_id": "FCAqi9C858g",
+      "title": "FCAqi9C858g",
+      "file": "FCAqi9C858g.mp3",
+      "mood": "phonk"
+    },
+    {
+      "track_id": "gMX6S9TBTP4",
+      "title": "gMX6S9TBTP4",
+      "file": "gMX6S9TBTP4.mp3",
+      "mood": "phonk"
+    },
+    {
+      "track_id": "hiWr2ekLBPY",
+      "title": "hiWr2ekLBPY",
+      "file": "hiWr2ekLBPY.mp3",
+      "mood": "phonk"
+    },
+    {
+      "track_id": "hYPsXdZo4i0",
+      "title": "hYPsXdZo4i0",
+      "file": "hYPsXdZo4i0.mp3",
+      "mood": "phonk"
+    },
+    {
+      "track_id": "IdStTswy0CA",
+      "title": "IdStTswy0CA",
+      "file": "IdStTswy0CA.mp3",
+      "mood": "phonk"
+    },
+    {
+      "track_id": "IngA3u4e_9Y",
+      "title": "IngA3u4e_9Y",
+      "file": "IngA3u4e_9Y.mp3",
+      "mood": "phonk"
+    },
+    {
+      "track_id": "iNGEnhFGOIc",
+      "title": "iNGEnhFGOIc",
+      "file": "iNGEnhFGOIc.mp3",
+      "mood": "phonk"
+    },
+    {
+      "track_id": "JBg2BbiL-RE",
+      "title": "JBg2BbiL-RE",
+      "file": "JBg2BbiL-RE.mp3",
+      "mood": "phonk"
+    },
+    {
+      "track_id": "K7mVrkuEp1k",
+      "title": "K7mVrkuEp1k",
+      "file": "K7mVrkuEp1k.mp3",
+      "mood": "phonk"
+    },
+    {
+      "track_id": "ktiovW7YIDg",
+      "title": "ktiovW7YIDg",
+      "file": "ktiovW7YIDg.mp3",
+      "mood": "phonk"
+    },
+    {
+      "track_id": "L2OQBXH4KC8",
+      "title": "L2OQBXH4KC8",
+      "file": "L2OQBXH4KC8.mp3",
+      "mood": "phonk"
+    },
+    {
+      "track_id": "m_52WB-sYd4",
+      "title": "m_52WB-sYd4",
+      "file": "m_52WB-sYd4.mp3",
+      "mood": "phonk"
+    },
+    {
+      "track_id": "Maed9JeJ55E",
+      "title": "Maed9JeJ55E",
+      "file": "Maed9JeJ55E.mp3",
+      "mood": "phonk"
+    },
+    {
+      "track_id": "mCFQ5m4hEYo",
+      "title": "mCFQ5m4hEYo",
+      "file": "mCFQ5m4hEYo.mp3",
+      "mood": "phonk"
+    },
+    {
+      "track_id": "mcNGseGGe1w",
+      "title": "mcNGseGGe1w",
+      "file": "mcNGseGGe1w.mp3",
+      "mood": "phonk"
+    },
+    {
+      "track_id": "MJJP8fTJsbw",
+      "title": "MJJP8fTJsbw",
+      "file": "MJJP8fTJsbw.mp3",
+      "mood": "phonk"
+    },
+    {
+      "track_id": "o7Db0EnQo0k",
+      "title": "o7Db0EnQo0k",
+      "file": "o7Db0EnQo0k.mp3",
+      "mood": "phonk"
+    },
+    {
+      "track_id": "OjzFOyNigUc",
+      "title": "OjzFOyNigUc",
+      "file": "OjzFOyNigUc.mp3",
+      "mood": "phonk"
+    },
+    {
+      "track_id": "ov-gPyPqlSs",
+      "title": "ov-gPyPqlSs",
+      "file": "ov-gPyPqlSs.mp3",
+      "mood": "phonk"
+    },
+    {
+      "track_id": "P5zj6X8lMrw",
+      "title": "P5zj6X8lMrw",
+      "file": "P5zj6X8lMrw.mp3",
+      "mood": "phonk"
+    },
+    {
+      "track_id": "peecvMDOY9Y",
+      "title": "peecvMDOY9Y",
+      "file": "peecvMDOY9Y.mp3",
+      "mood": "phonk"
+    },
+    {
+      "track_id": "Pp1Au8Fz2Ao",
+      "title": "Pp1Au8Fz2Ao",
+      "file": "Pp1Au8Fz2Ao.mp3",
+      "mood": "phonk"
+    },
+    {
+      "track_id": "pTpP8iPeEK8",
+      "title": "pTpP8iPeEK8",
+      "file": "pTpP8iPeEK8.mp3",
+      "mood": "phonk"
+    },
+    {
+      "track_id": "qpkuSIc4GLs",
+      "title": "qpkuSIc4GLs",
+      "file": "qpkuSIc4GLs.mp3",
+      "mood": "phonk"
+    },
+    {
+      "track_id": "qUO10jbfePs",
+      "title": "qUO10jbfePs",
+      "file": "qUO10jbfePs.mp3",
+      "mood": "phonk"
+    },
+    {
+      "track_id": "qVNcNxfEwUM",
+      "title": "qVNcNxfEwUM",
+      "file": "qVNcNxfEwUM.mp3",
+      "mood": "phonk"
+    },
+    {
+      "track_id": "QyHCrReZALc",
+      "title": "QyHCrReZALc",
+      "file": "QyHCrReZALc.mp3",
+      "mood": "phonk"
+    },
+    {
+      "track_id": "rSpwqZJJGCM",
+      "title": "rSpwqZJJGCM",
+      "file": "rSpwqZJJGCM.mp3",
+      "mood": "phonk"
+    },
+    {
+      "track_id": "SFdcqUhofUQ",
+      "title": "SFdcqUhofUQ",
+      "file": "SFdcqUhofUQ.mp3",
+      "mood": "phonk"
+    },
+    {
+      "track_id": "SHV-VmypTj8",
+      "title": "SHV-VmypTj8",
+      "file": "SHV-VmypTj8.mp3",
+      "mood": "phonk"
+    },
+    {
+      "track_id": "sM5sYoycQjA",
+      "title": "sM5sYoycQjA",
+      "file": "sM5sYoycQjA.mp3",
+      "mood": "phonk"
+    },
+    {
+      "track_id": "T85bpdR5QZM",
+      "title": "T85bpdR5QZM",
+      "file": "T85bpdR5QZM.mp3",
+      "mood": "phonk"
+    },
+    {
+      "track_id": "Tm1YWyAHrN8",
+      "title": "Tm1YWyAHrN8",
+      "file": "Tm1YWyAHrN8.mp3",
+      "mood": "phonk"
+    },
+    {
+      "track_id": "TvYOiIVd7-o",
+      "title": "TvYOiIVd7-o",
+      "file": "TvYOiIVd7-o.mp3",
+      "mood": "phonk"
+    },
+    {
+      "track_id": "TxFxBXbrOpo",
+      "title": "TxFxBXbrOpo",
+      "file": "TxFxBXbrOpo.mp3",
+      "mood": "phonk"
+    },
+    {
+      "track_id": "WE5_oICtZL8",
+      "title": "WE5_oICtZL8",
+      "file": "WE5_oICtZL8.mp3",
+      "mood": "phonk"
+    },
+    {
+      "track_id": "wWxmdgTVHdM",
+      "title": "wWxmdgTVHdM",
+      "file": "wWxmdgTVHdM.mp3",
+      "mood": "phonk"
+    },
+    {
+      "track_id": "yShYPk7eKds",
+      "title": "yShYPk7eKds",
+      "file": "yShYPk7eKds.mp3",
+      "mood": "phonk"
+    },
+    {
+      "track_id": "yW8dImUTdE4",
+      "title": "yW8dImUTdE4",
+      "file": "yW8dImUTdE4.mp3",
+      "mood": "phonk"
+    },
+    {
+      "track_id": "z2HN5YbLQsk",
+      "title": "z2HN5YbLQsk",
+      "file": "z2HN5YbLQsk.mp3",
+      "mood": "phonk"
+    }
+  ]
+}

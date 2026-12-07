@@ -1,0 +1,42 @@
+{
+  "generated_at": "2026-06-14T02:46:02.718308+00:00",
+  "items": [
+    {
+      "key": "story:spoiler",
+      "label": "Story — OP spoiler teaser",
+      "score": 4.0,
+      "reason": "base=4.0; account_reels_performing",
+      "cmd": [
+        "python",
+        "scripts/publish_story.py",
+        "--preset",
+        "spoiler_teaser",
+        "--with-music"
+      ]
+    },
+    {
+      "key": "feed:trending_jjk",
+      "label": "Feed — JJK trending card",
+      "score": 2.4,
+      "reason": "base=4.0; account_reels_performing",
+      "cmd": [
+        "python",
+        "scripts/publish_trending.py",
+        "--only",
+        "1"
+      ]
+    },
+    {
+      "key": "feed:trending_op",
+      "label": "Feed — One Piece trending card",
+      "score": 2.4,
+      "reason": "base=4.0; account_reels_performing",
+      "cmd": [
+        "python",
+        "scripts/publish_trending.py",
+        "--only",
+        "3"
+      ]
+    }
+  ]
+}

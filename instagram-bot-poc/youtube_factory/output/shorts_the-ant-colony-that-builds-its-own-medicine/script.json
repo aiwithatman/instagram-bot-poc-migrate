@@ -1,0 +1,22 @@
+{
+  "title": "The Ant Colony That Builds Its Own Medicine",
+  "hook": "A tiny ant colony actively cultivates its own medicine. They farm bacteria on their bodies, producing powerful antibiotics. This protects their food and their entire civilization.",
+  "scenes": [
+    {
+      "narration": "Deep underground, leafcutter ants maintain vast fungus gardens. This cultivated fungus is their sole food source. But a deadly parasite threatens their precious crop, capable of wiping out an entire colony overnight.",
+      "visual": "Wide shot, soft underground lighting, showing the intricate, spongy structure of a leafcutter ant fungus garden, with many ants moving within it.",
+      "stock": "leafcutter ant fungus garden, ant colony underground, ant farming"
+    },
+    {
+      "narration": "To fight back, these ants carry a special bacterium on their bodies. This tiny ally produces potent antibiotics. The ants meticulously spread these compounds throughout their fungus gardens, creating a protective shield.",
+      "visual": "Macro shot, soft focused lighting, showing a single ant's body segment with tiny, almost microscopic fuzzy patches, then its legs touching the fungus.",
+      "stock": "ant colony ant body close-up, ant grooming fungus, ant fungal garden"
+    },
+    {
+      "narration": "It's a living pharmacy, constantly maintained. The ants are not just users; they are farmers of their own medicine. This incredible symbiosis ensures their survival, a testament to nature's complex solutions.",
+      "visual": "Dynamic shot, medium angle, warm natural light, showing multiple ants meticulously tending to the fungus garden, some moving leaves, others touching the fungal mass.",
+      "stock": "leafcutter ants working, ant colony activity, ant farming fungus"
+    }
+  ],
+  "outro": "Ants prove nature holds endless wonders. Subscribe for more facts."
+}

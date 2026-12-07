@@ -1,0 +1,22 @@
+{
+  "title": "The Ghost Ship Mary Celeste",
+  "hook": "In 1872, the brigantine Mary Celeste is found adrift, completely abandoned. Her captain, his family, and crew vanished. No distress signal, no struggle. What happened?",
+  "scenes": [
+    {
+      "narration": "December 4, 1872. The ship Dei Gratia spots a vessel sailing erratically. It's the Mary Celeste. On board, they find an empty ship, yet everything appears orderly. A meal is half-eaten.",
+      "visual": "Wide shot, a wooden brigantine sails alone on a vast, calm ocean under a hazy afternoon sun.",
+      "stock": "mary celeste brigantine ship, atlantic ocean, abandoned vessel, 1800s sailing"
+    },
+    {
+      "narration": "Her cargo of industrial alcohol is untouched. Valuables remain in place. The ship is seaworthy, sails partly set. Yet, the captain's log is ten days old. The only missing item is a lifeboat.",
+      "visual": "Close-up inside a ship's cabin, a half-eaten bowl of food sits on a wooden table, dust motes catch light from a single porthole.",
+      "stock": "mary celeste ship cabin interior, empty ship, abandoned food, 1800s artifacts"
+    },
+    {
+      "narration": "No signs of pirates, mutiny, or struggle. Theories range from sea monster attack to a sudden squall. Most plausible: a hasty evacuation after fear of cargo fumes. The mystery endures.",
+      "visual": "High angle shot looking down into an empty, wooden ship's hold, shadows filling the space, a slight glint on stacked barrels.",
+      "stock": "mary celeste ship cargo hold, wooden barrels, dark shadows, mystery historical"
+    }
+  ],
+  "outro": "The Mary Celeste remains history's most baffling maritime enigma. Subscribe for more facts."
+}

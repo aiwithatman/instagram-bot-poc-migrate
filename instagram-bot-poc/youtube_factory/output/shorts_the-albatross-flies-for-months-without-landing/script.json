@@ -1,0 +1,22 @@
+{
+  "title": "The Ghost of the Ocean",
+  "hook": "This giant seabird spends six consecutive years flying across the open ocean without ever touching the solid ground once.",
+  "scenes": [
+    {
+      "narration": "Wandering albatrosses lock their shoulder joints in place. This clever anatomical trick lets them glide effortlessly on wind currents forever.",
+      "visual": "Extreme close up of massive wingspan, low angle, harsh golden hour sunset lighting",
+      "stock": "albatross flying ocean"
+    },
+    {
+      "narration": "They sleep entirely on the wing. Their brains shut down one hemisphere at a time while steering automatically through gale force winds.",
+      "visual": "Wide panoramic shot, high angle drone view, stormy dark ocean waves, gloomy overcast lighting",
+      "stock": "albatross flies for stormy sea waves"
+    },
+    {
+      "narration": "Only when it is time to breed do they finally return to remote islands, landing for the first time in years.",
+      "visual": "Medium tracking shot, eye level, lonely rocky island shore, stark morning daylight",
+      "stock": "albatross flies for albatross nesting island"
+    }
+  ],
+  "outro": "Nature holds impossible secrets. Subscribe for more facts."
+}

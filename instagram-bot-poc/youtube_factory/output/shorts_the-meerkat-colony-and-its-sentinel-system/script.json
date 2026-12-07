@@ -1,0 +1,23 @@
+{
+  "title": "The Meerkat Colony and Its Sentinel System",
+  "fallback": true,
+  "hook": "The Meerkat Colony and Its Sentinel System. It is documented, proven, and almost nobody knows about it.",
+  "scenes": [
+    {
+      "narration": "The Meerkat Colony and Its Sentinel System. This is documented, photographed and proven.",
+      "visual": "the animal in its natural habitat",
+      "stock": "meerkat colony its wildlife close up"
+    },
+    {
+      "narration": "Scientists measured it, and the numbers do not make sense.",
+      "visual": "close up of the animal's body",
+      "stock": "meerkat colony its animal in natural habitat"
+    },
+    {
+      "narration": "That is why the stories about it never died out.",
+      "visual": "the animal moving in its habitat",
+      "stock": "meerkat colony its macro wildlife shot"
+    }
+  ],
+  "outro": "Subscribe for more facts."
+}

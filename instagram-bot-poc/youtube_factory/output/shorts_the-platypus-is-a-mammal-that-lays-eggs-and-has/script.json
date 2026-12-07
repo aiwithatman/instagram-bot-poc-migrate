@@ -1,0 +1,22 @@
+{
+  "title": "The Platypus: Mammal That Lays Eggs and Has Venom Spurs",
+  "hook": "Imagine a mammal that lays eggs. Now, imagine it has venom spurs. This creature is real.",
+  "scenes": [
+    {
+      "narration": "The platypus is a bizarre mammal from Australia. It possesses a duck-bill and webbed feet, defying typical animal classifications.",
+      "visual": "Extreme close-up, low angle, of a platypus's distinctive bill and eyes, dimly lit.",
+      "stock": "platypus bill, platypus underwater, australian wildlife"
+    },
+    {
+      "narration": "Unlike most mammals, the female platypus lays eggs. These eggs incubate in a burrow before hatching into tiny, blind young.",
+      "visual": "Overhead shot, soft lighting, of a platypus nest in a burrow with eggs.",
+      "stock": "platypus egg, platypus burrow, monotreme reproduction"
+    },
+    {
+      "narration": "Male platypuses have a venomous spur on their hind legs. It can deliver a potent toxin, used for defense and combat.",
+      "visual": "Close-up, side profile, of a male platypus's hind leg with spur visible, dramatic lighting.",
+      "stock": "platypus spur, platypus venom, male platypus"
+    }
+  ],
+  "outro": "A venomous, egg-laying mammal. Subscribe for more facts."
+}

@@ -1,0 +1,38 @@
+{
+  "title": "The Albatross Flies for Months Without Landing",
+  "fallback": true,
+  "hook": "The Albatross Flies for Months Without Landing. It sounds impossible, but scientists have documented it in the wild. What you are about to see is not fiction.",
+  "scenes": [
+    {
+      "narration": "What looks impossible in the deep ocean often turns out to be real.",
+      "visual": "dark deep ocean water with faint blue light from above",
+      "stock": "albatross flies for deep ocean underwater"
+    },
+    {
+      "narration": "The Albatross Flies for Months Without Landing is one of the strangest animals on record, and it is real.",
+      "visual": "unusual wild animal close up in its natural habitat",
+      "stock": "albatross flies for wild animal close up"
+    },
+    {
+      "narration": "Scientists documented it in detail, and the evidence is hard to argue with.",
+      "visual": "wildlife biologist examining an animal in the field",
+      "stock": "albatross flies for wildlife research field"
+    },
+    {
+      "narration": "Its survival tricks are the reason stories about it never died out.",
+      "visual": "animal hiding among rocks in its natural environment",
+      "stock": "albatross flies for animal in nature"
+    },
+    {
+      "narration": "Even today, seeing one alive is rare for most people on Earth.",
+      "visual": "vast natural habitat landscape seen from above",
+      "stock": "albatross flies for wild landscape nature"
+    },
+    {
+      "narration": "And the next one you meet may be the last one ever filmed.",
+      "visual": "sunset over a remote coastline with open sea",
+      "stock": "albatross flies for coastline sunset sea"
+    }
+  ],
+  "outro": "Subscribe for more facts."
+}

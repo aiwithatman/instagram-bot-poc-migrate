@@ -1,0 +1,22 @@
+{
+  "title": "The Fish That Shoots Down Its Prey",
+  "hook": "This fish hunts insects from ABOVE, not below. The archerfish shoots powerful jets of water, knocking unsuspecting prey from the air. An impossible aim.",
+  "scenes": [
+    {
+      "narration": "Deep in mangrove swamps and estuaries, a small fish watches. An insect lands on an overhanging leaf, a tiny shadow against the light. The archerfish locks onto its target, patience unwavering.",
+      "visual": "POV from just below water surface, looking up at dappled sunlight filtering through mangrove leaves, an insect visible on a leaf.",
+      "stock": "archerfish mangrove, insect leaf, water surface"
+    },
+    {
+      "narration": "With incredible precision, it positions itself. Specialized gills and mouth form a perfect nozzle. A sudden, powerful burst of water erupts, a liquid bullet soaring upwards. It defies gravity.",
+      "visual": "Extreme close-up, underwater, of an archerfish's mouth as it expels a stream of water towards the surface, backlit by sunlight.",
+      "stock": "archerfish shooting water, fish mouth, water jet"
+    },
+    {
+      "narration": "The water jet travels with surprising force, impacting the tiny insect. It tumbles into the water below, stunned. The archerfish quickly snatches its meal. A deadly, aquatic sniper.",
+      "visual": "Slow-motion shot, half above and half below water, showing the insect falling from a leaf into the water, and the archerfish rising to consume it.",
+      "stock": "insect falling water, archerfish hunting, fish eating insect"
+    }
+  ],
+  "outro": "A true marvel of evolution. Subscribe for more facts."
+}

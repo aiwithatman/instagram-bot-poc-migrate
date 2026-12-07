@@ -1,0 +1,46 @@
+name: YouTube Factory Daily
+
+on:
+  schedule:
+    - cron: '30 6 * * *'  # 6:30 AM UTC daily
+  workflow_dispatch:  # manual trigger
+
+jobs:
+  build-and-upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360  # 6 hours max
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install system dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+
+      - name: Install Python dependencies
+        run: |
+          cd instagram-bot-poc/youtube_factory
+          pip install -r ../../requirements.txt
+
+      - name: Run YouTube Factory
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          LOCAL_TEXT_MODEL: qwen3.5:4b
+        run: |
+          cd instagram-bot-poc/youtube_factory
+          python daily.py --niche both --resolution 1080 --with-shorts
+        timeout-minutes: 300
+
+      - name: Upload artifacts
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: youtube-factory-output
+          path: instagram-bot-poc/youtube_factory/output/
+          retention-days: 7

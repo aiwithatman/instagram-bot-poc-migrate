@@ -1,0 +1,22 @@
+{
+  "hook": {
+    "source": "commons",
+    "credit": "Odontodactylus scyllarus1.jpg by Jens Petersen (CC BY 2.5)"
+  },
+  "scene_00": {
+    "source": "commons",
+    "credit": "Camarón mantis (Odontodactylus scyllarus), Anilao, Filipinas, 2023-08-24, DD 164.jpg by Diego Delso (CC BY-SA 4.0)"
+  },
+  "scene_01": {
+    "source": "commons",
+    "credit": "Odontodactylus scyllarus Réunion.jpg by Cédric Péneau (CC BY-SA 4.0)"
+  },
+  "scene_02": {
+    "source": "commons",
+    "credit": "Camarón mantis (Odontodactylus scyllarus), Zanzíbar, Tanzania, 2024-06-01, DD 09.jpg by Diego Delso (CC BY-SA 4.0)"
+  },
+  "outro": {
+    "source": "commons",
+    "credit": "Mantis shrimp from front.jpg by Jenny (CC BY 2.0)"
+  }
+}

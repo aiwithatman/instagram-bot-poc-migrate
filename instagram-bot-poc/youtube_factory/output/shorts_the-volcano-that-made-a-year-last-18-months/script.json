@@ -1,0 +1,22 @@
+{
+  "title": "The Volcano That Made a Year Last 18 Months",
+  "hook": "In 1815, a single volcanic eruption plunged Earth into an 18-month winter. Crops failed globally, leading to widespread famine and disease across continents.",
+  "scenes": [
+    {
+      "narration": "Mount Tambora, an Indonesian colossus, erupted with unimaginable force. Its explosion was one of the loudest in recorded history, blasting dust and sulfur high into the stratosphere. Billions of tons of ash darkened the skies.",
+      "visual": "Extreme wide shot, low angle. Night. A massive volcano erupts, spewing glowing lava and a colossal ash cloud against a starless sky, illuminated by the eruption itself.",
+      "stock": "tambora eruption, indonesia volcano, volcanic ash cloud"
+    },
+    {
+      "narration": "This vast cloud spread worldwide, dimming sunlight for over a year. 1816 became the 'Year Without a Summer' as global temperatures plummeted. Frost hit even in June, devastating harvests across Europe and North America.",
+      "visual": "Aerial shot, overcast day. Fields of withered, frosted crops stretch endlessly under a perpetually grey, hazy sky. A single, desolate figure walks slowly.",
+      "stock": "volcano 1816 year without summer, crop failure, global cooling, frost damage"
+    },
+    {
+      "narration": "Food shortages caused widespread starvation and cholera outbreaks. Desperate populations migrated, sparking social unrest and economic collapse. This single volcano directly impacted millions, reshaping global societies for years.",
+      "visual": "Medium shot, eye-level. A somber, crowded village street in dim, diffused light. People appear thin and weary, some wrapped in blankets despite the season.",
+      "stock": "volcano historical famine, 19th century poverty, disease outbreak, historical migration"
+    }
+  ],
+  "outro": "This single event reshaped history. Subscribe for more facts."
+}

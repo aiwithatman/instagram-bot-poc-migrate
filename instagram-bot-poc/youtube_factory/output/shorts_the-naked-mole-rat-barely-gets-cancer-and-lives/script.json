@@ -1,0 +1,22 @@
+{
+  "title": "Naked Mole Rat: The Animal That Barely Gets Cancer and Lives 30 Years",
+  "hook": "This wrinkly creature looks bizarre. But its secret? It almost never gets cancer and lives an incredibly long life for its size.",
+  "scenes": [
+    {
+      "narration": "Meet the naked mole rat. This small, hairless mammal lives underground in East Africa. It's built for a tough life in tunnels.",
+      "visual": "Low angle shot, dimly lit, focusing on a naked mole rat emerging from a burrow entrance.",
+      "stock": "naked mole rat burrow"
+    },
+    {
+      "narration": "Most animals its size live only a few years. Naked mole rats can live for over 30 years, a true biological marvel.",
+      "visual": "Close-up shot, side profile, showing the rodent's large incisors and small eyes.",
+      "stock": "naked mole rat close up"
+    },
+    {
+      "narration": "Their cells have a unique shield against cancer. This makes them incredibly resistant to the disease, a mystery scientists are still solving.",
+      "visual": "Extreme close-up, overhead shot, highlighting the texture of the mole rat's skin.",
+      "stock": "naked mole rat skin texture"
+    }
+  ],
+  "outro": "An animal that defies aging. Subscribe for more facts."
+}

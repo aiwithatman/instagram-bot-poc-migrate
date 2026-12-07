@@ -1,0 +1,38 @@
+{
+  "title": "The Aztecs Built a Floating City and Lost It in Days",
+  "fallback": true,
+  "hook": "The Aztecs Built a Floating City and Lost It in Days. It is documented, proven, and almost nobody knows about it.",
+  "scenes": [
+    {
+      "narration": "The Aztecs Built a Floating City and Lost It in Days. This is documented, photographed and proven.",
+      "visual": "the animal in its natural habitat",
+      "stock": "aztecs ancient ruins"
+    },
+    {
+      "narration": "Scientists measured it, and the numbers do not make sense.",
+      "visual": "close up of the animal's body",
+      "stock": "aztecs historical artifact"
+    },
+    {
+      "narration": "That is why the stories about it never died out.",
+      "visual": "the animal moving in its habitat",
+      "stock": "aztecs ancient city"
+    },
+    {
+      "narration": "The Aztecs Built a Floating City and Lost It in Days. This is documented, photographed and proven.",
+      "visual": "the animal in its natural habitat",
+      "stock": "aztecs ancient ruins"
+    },
+    {
+      "narration": "Scientists measured it, and the numbers do not make sense.",
+      "visual": "close up of the animal's body",
+      "stock": "aztecs historical artifact"
+    },
+    {
+      "narration": "That is why the stories about it never died out.",
+      "visual": "the animal moving in its habitat",
+      "stock": "aztecs ancient city"
+    }
+  ],
+  "outro": "Subscribe for more facts."
+}

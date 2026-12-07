@@ -1,0 +1,22 @@
+{
+  "title": "The Glass Frog Is Almost Completely Transparent",
+  "hook": "You can see this animal's beating heart through its chest. It is a real vertebrate, and it is almost completely transparent.",
+  "scenes": [
+    {
+      "narration": "Centrolenidae frogs hide in rainforest canopies. Their belly skin lets light pass right through. Predators looking up from below see nothing.",
+      "visual": "Macro close-up, low angle, glowing green canopy leaves, soft backlighting on tiny green amphibian.",
+      "stock": "glass frog leaf"
+    },
+    {
+      "narration": "Where do the red blood cells go during the day? Scientists discovered the liver packs ninety percent of them away inside its mirror-coated walls.",
+      "visual": "Extreme close-up macro shot, side profile, soft lab lighting revealing internal organs and pulsing red heart.",
+      "stock": "glass frog frog organs anatomy"
+    },
+    {
+      "narration": "Clumping cells together stops blood from clotting while resting. Once active again, the cells release back into the bloodstream instantly.",
+      "visual": "Close-up macro shot, top-down angle, dark tropical background, single tiny amphibian clinging to a wet stem.",
+      "stock": "glass frog rainforest frog"
+    }
+  ],
+  "outro": "Nature hides its best secrets in plain sight. Subscribe for more facts."
+}

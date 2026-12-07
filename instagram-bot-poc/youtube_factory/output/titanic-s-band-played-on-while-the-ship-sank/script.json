@@ -1,0 +1,37 @@
+{
+  "title": "Titanic's Last Stand: The Band Played On",
+  "hook": "As chaos erupted and lifeboats launched into the icy Atlantic, a small group of musicians refused to flee. They stood fast on the deck of the RMS Titanic, their instruments cutting through the night. This final performance became a legend, a testament to courage.",
+  "scenes": [
+    {
+      "narration": "April 1912. The RMS Titanic, a marvel of engineering, embarks on its maiden voyage. A floating palace, deemed 'unsinkable,' it carries over 2,200 souls across the Atlantic. Champagne flows, orchestras play, and dreams of a new world fill the air. No one imagines the impending disaster.",
+      "visual": "Wide shot, low angle, showing the enormous hull of a grand ocean liner at sunset.",
+      "stock": "titanic s band titanic ocean liner, 1912 ship, luxury liner deck"
+    },
+    {
+      "narration": "Late on April 14th, a dark mass looms ahead. An iceberg, barely visible in the frigid night. Too late. A shudder rips through the colossal vessel. Water breaches the hull in multiple compartments. The 'unsinkable' ship begins its slow, agonizing descent into the ocean depths.",
+      "visual": "Close-up, dark blue filter, showing jagged ice against a metal hull.",
+      "stock": "titanic s band iceberg ocean, ship hull damage, dark night sea"
+    },
+    {
+      "narration": "Amidst the growing panic, a different sound emerges. Wallace Hartley, the bandmaster, gathers his eight musicians. Their mission: to calm the passengers, to maintain a semblance of order. They choose music, a universal language, to soothe the terror. Their stage: the boat deck, now tilting precariously.",
+      "visual": "Medium shot, low light, a group of musicians in formal attire gathering on a ship deck.",
+      "stock": "titanic s band titanic band, orchestra musicians, 1912 formal wear"
+    },
+    {
+      "narration": "The band plays hymns, waltzes, and popular tunes. Witnesses recall their unwavering dedication. The most famous tune, often cited, is 'Nearer, My God, to Thee.' While this specific piece remains debated, their presence offered a profound, final comfort. It is an act of extraordinary selflessness.",
+      "visual": "Overhead shot, dim light, instruments lying abandoned on a water-filled deck.",
+      "stock": "titanic s band ship deck water, violin abandoned, 1912 ship sinking"
+    },
+    {
+      "narration": "As the bow dips further, the stern rises dramatically. Debris, people, and lifeboats scatter across the freezing water. The band continues, their music fading only as the deck plunges beneath the waves. Not one musician survives the disaster. They played until the very end, fulfilling their duty.",
+      "visual": "Extreme wide shot, dark, showing the silhouette of a sinking ship's stern against a starless sky.",
+      "stock": "titanic s band sinking ship silhouette, ocean dark night, ship stern rising"
+    },
+    {
+      "narration": "The story of Titanic's band becomes an enduring symbol. It speaks of human resilience, courage, and the power of art even in the direst circumstances. Their sacrifice, a final act of grace, is etched into history. It reminds us that heroism can emerge from the most unexpected places, even a bandstand.",
+      "visual": "Medium close-up, soft light, an old, framed photograph of musicians in formal attire.",
+      "stock": "titanic s band vintage band photo, 1912 musicians portrait, old framed picture"
+    }
+  ],
+  "outro": "The unsinkable spirit of Titanic's musicians echoes through time. Their legacy, a poignant reminder of profound courage. Subscribe for more facts."
+}

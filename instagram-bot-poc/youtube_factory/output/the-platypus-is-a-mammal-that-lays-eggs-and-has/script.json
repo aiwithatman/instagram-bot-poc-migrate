@@ -1,0 +1,38 @@
+{
+  "title": "The Platypus Is a Mammal That Lays Eggs and Has Venom Spurs",
+  "fallback": true,
+  "hook": "The Platypus Is a Mammal That Lays Eggs and Has Venom Spurs. It is documented, proven, and almost nobody knows about it.",
+  "scenes": [
+    {
+      "narration": "The Platypus Is a Mammal That Lays Eggs and Has Venom Spurs. This is documented, photographed and proven.",
+      "visual": "the animal in its natural habitat",
+      "stock": "platypus is mammal deep sea creature"
+    },
+    {
+      "narration": "Scientists measured it, and the numbers do not make sense.",
+      "visual": "close up of the animal's body",
+      "stock": "platypus is mammal wild animal close up"
+    },
+    {
+      "narration": "That is why the stories about it never died out.",
+      "visual": "the animal moving in its habitat",
+      "stock": "platypus is mammal octopus underwater"
+    },
+    {
+      "narration": "The Platypus Is a Mammal That Lays Eggs and Has Venom Spurs. This is documented, photographed and proven.",
+      "visual": "the animal in its natural habitat",
+      "stock": "platypus is mammal deep sea creature"
+    },
+    {
+      "narration": "Scientists measured it, and the numbers do not make sense.",
+      "visual": "close up of the animal's body",
+      "stock": "platypus is mammal wild animal close up"
+    },
+    {
+      "narration": "That is why the stories about it never died out.",
+      "visual": "the animal moving in its habitat",
+      "stock": "platypus is mammal octopus underwater"
+    }
+  ],
+  "outro": "Subscribe for more facts."
+}

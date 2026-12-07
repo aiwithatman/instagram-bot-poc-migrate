@@ -1,0 +1,37 @@
+{
+  "title": "The Electric Eel Delivers 800 Volts",
+  "hook": "Imagine a living battery, generating enough power to stop a beating heart. Deep in the rivers of South America, a true marvel lurks. This master of electricity delivers an astonishing shock, over 800 volts, capable of disabling large prey and predators alike.",
+  "scenes": [
+    {
+      "narration": "This is the electric eel, *Electrophorus voltai*. It is not a true eel, but a type of knifefish. It navigates the slow-moving, oxygen-poor waters of the Amazon and Orinoco basins. Here, in the dim, muddy depths, it relies on an extraordinary sense to hunt and survive, a power unique among most creatures.",
+      "visual": "Wide shot, murky green-brown river water, a long, dark fish shape moving slowly through dense underwater vegetation, dappled light filtering from above.",
+      "stock": "amazon river, electric eel, freshwater fish, murky water"
+    },
+    {
+      "narration": "The secret to its power lies in specialized organs, covering 80% of its body. Thousands of modified muscle cells, called electrocytes, stack in columns like tiny biological batteries. Each electrocyte generates a small charge. When triggered, they all fire simultaneously, creating an immense electrical discharge.",
+      "visual": "Extreme close-up, translucent animation overlay showing hexagonal cell structures firing in sequence, then a wider shot of the eel's flank, pulsing faintly.",
+      "stock": "electric eel delivers electrocyte, electric organ, fish biology, eel anatomy"
+    },
+    {
+      "narration": "Hunting is precise. The eel emits low-voltage pulses, like a radar, to navigate and locate hidden prey. These weak electric fields detect distortions caused by other fish. Once prey is identified, the eel unleashes a targeted, high-voltage burst. This sudden jolt instantly paralyzes its victim, making capture effortless.",
+      "visual": "POV shot from near riverbed, murky water, faint ripples distorting vision. A small fish darts past, then a long, dark shadow of the eel appears, followed by a quick flash of light (simulated discharge).",
+      "stock": "electric eel hunting, amazonian fish, fish prey, underwater predator"
+    },
+    {
+      "narration": "When attacking or defending, the eel delivers its full arsenal. Over 800 volts surge through the water, at a current up to one amp. This extreme shock causes involuntary muscle contractions in its target, rendering it helpless. Even large predators, like caimans or jaguars drinking from the river, retreat immediately.",
+      "visual": "Slow motion shot of a small fish convulsing violently in water, then a wider shot of the eel coiled slightly, electric discharge visibly emanating.",
+      "stock": "electric eel shock, fish paralysis, high voltage, underwater defense"
+    },
+    {
+      "narration": "Unlike most fish, the electric eel must surface regularly to breathe air. Its gills are inefficient for oxygen uptake; instead, it uses a specialized mouth structure. This adaptation allows it to thrive in stagnant, oxygen-depleted waters where other predators struggle. It truly masters its challenging environment.",
+      "visual": "Close-up underwater, the eel's head breaking the surface of the water, taking a gulp of air, then submerging smoothly. Bright sunlight reflects off the water's surface.",
+      "stock": "electric eel breathing, surface breath, amazonian river, air breathing fish"
+    },
+    {
+      "narration": "When threatened outside the water, this creature can even launch a terrifying aerial attack. It rises from the surface, pressing its chin against a perceived threat. This direct contact channels its full electrical power, amplified by the reduced conductivity of air. A truly shocking last line of defense.",
+      "visual": "Dramatic shot from low angle, the eel's head and upper body emerging from the water, directed towards the camera, water dripping from its scales, a sense of raw power.",
+      "stock": "electric eel jump, predator defense, animal attack, amazon wildlife"
+    }
+  ],
+  "outro": "The electric eel is a living testament to nature's incredible ingenuity. Its power is not magic, but pure biological engineering. This master of electricity proves that truth is often stranger than fiction. Subscribe for more facts."
+}

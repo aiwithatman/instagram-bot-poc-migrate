@@ -1,0 +1,38 @@
+{
+  "title": "King Richard III Was Found Under a Parking Lot",
+  "fallback": true,
+  "hook": "King Richard III Was Found Under a Parking Lot. What really happened has been debated for thousands of years. The truth is stranger than anything you were taught.",
+  "scenes": [
+    {
+      "narration": "For centuries, scholars believed this was only a legend. The evidence says otherwise.",
+      "visual": "ancient ruins half buried in desert sand at dusk",
+      "stock": "king richard iii desert ruins"
+    },
+    {
+      "narration": "The story of King Richard III Was Found Under a Parking Lot begins in a world radically different from ours.",
+      "visual": "vast ancient city skyline with stone temples under storm clouds",
+      "stock": "king richard iii ancient city ruins"
+    },
+    {
+      "narration": "What the records describe should not have been possible.",
+      "visual": "close up of ancient carved stone tablets with mysterious symbols",
+      "stock": "king richard iii ancient carvings tablets"
+    },
+    {
+      "narration": "Then, in the evidence, a pattern emerged that changed everything.",
+      "visual": "archaeologists brushing dust off a monumental discovery by torchlight",
+      "stock": "king richard iii archaeology excavation dig"
+    },
+    {
+      "narration": "Every answer revealed a deeper question no one was prepared for.",
+      "visual": "dark underground chamber illuminated by a single shaft of light",
+      "stock": "king richard iii ancient underground chamber"
+    },
+    {
+      "narration": "And what was found at the end still divides experts to this day.",
+      "visual": "sunrise over a forgotten monument reclaimed by the desert",
+      "stock": "king richard iii ancient monument desert"
+    }
+  ],
+  "outro": "Subscribe for more facts."
+}

@@ -1,0 +1,22 @@
+{
+  "title": "The Shape-Shifting Octopus",
+  "hook": "This octopus doesn't just camouflage. It transforms its body to perfectly mimic over fifteen different dangerous animals. It's a master of disguise, surviving by becoming something else entirely.",
+  "scenes": [
+    {
+      "narration": "Deep in Indo-Pacific waters, a creature unlike any other patrols the sandy seafloor. The Mimic Octopus doesn't just change color; it physically rearranges its limbs to become other animals.",
+      "visual": "Wide shot, sandy seafloor, an octopus slowly unfurling an arm, soft natural light.",
+      "stock": "mimic octopus, sandy seafloor, octopus camouflage, indo-pacific ocean"
+    },
+    {
+      "narration": "Watch as it flattens its body, adopting the shape and stripe patterns of a venomous flatfish. Or it extends two arms, waving them like a deadly banded sea snake.",
+      "visual": "Close-up, an octopus's skin rippling, then quickly flattening and changing texture, imitating a flatfish.",
+      "stock": "mimic octopus flatfish, octopus sea snake, underwater mimicry"
+    },
+    {
+      "narration": "This incredible shapeshifting is a survival strategy. By imitating toxic or predatory species, it confuses and deters potential attackers, escaping danger with an astonishing display.",
+      "visual": "Medium shot, the octopus performing a full mimicry (e.g., lionfish or sea snake), a distant fish recoiling.",
+      "stock": "mimic octopus defense, octopus predator deterrence, ocean survival"
+    }
+  ],
+  "outro": "Nature's illusions are truly astounding. Subscribe for more facts."
+}

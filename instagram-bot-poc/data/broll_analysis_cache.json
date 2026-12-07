@@ -1,0 +1,896 @@
+{
+  "comedy\\nami_cc_scene001.mp4": {
+    "character": "Nami",
+    "anime": "One Piece",
+    "best_category": "comedy",
+    "description": "Nami looks shocked and surprised, sweating profusely.",
+    "_cached": false
+  },
+  "comedy\\nami_cc_scene002.mp4": {
+    "character": "Nami",
+    "anime": "One Piece",
+    "best_category": "fights",
+    "description": "Nami holds her Clima-Tact with a determined expression, ready for battle, with other characters in the background.",
+    "_cached": false
+  },
+  "comedy\\nami_cc_scene003.mp4": {
+    "character": "Nami",
+    "anime": "One Piece",
+    "best_category": "fights",
+    "description": "Nami looks surprised while holding her Clima-Tact in a vibrant forest setting.",
+    "_cached": false
+  },
+  "comedy\\nami_cc_scene004.mp4": {
+    "character": "Nami",
+    "anime": "One Piece",
+    "best_category": "fights",
+    "description": "Nami looks on with a serious expression as a powerful red energy glows beside her.",
+    "_cached": false
+  },
+  "comedy\\nami_cc_scene005.mp4": {
+    "error": "invalid json: {\"character\": \"Nami\", \"anime\": \"One Piece\", \"best_category\": \"unknown\", \"description\": \"Nami from One Piece is seen wearing a straw hat, looking calmly under",
+    "_cached": false
+  },
+  "comedy\\nami_cc_scene006.mp4": {
+    "character": "Nami",
+    "anime": "One Piece",
+    "best_category": "heavy_flex",
+    "description": "Nami from One Piece confidently poses in a blue bikini while holding her Clima-Tact staff.",
+    "_cached": false
+  },
+  "comedy\\nami_cc_scene007.mp4": {
+    "character": "Nami, Sanji, Usopp",
+    "anime": "One Piece",
+    "best_category": "comedy",
+    "description": "Nami smiles while Sanji smokes in the background and Usopp looks surprised or scared in a grand interior setting.",
+    "_cached": false
+  },
+  "comedy\\nami_nocc_scene001.mp4": {
+    "character": "Nami",
+    "anime": "One Piece",
+    "best_category": "comedy",
+    "description": "Nami looks surprised and flustered, covered in sweat drops and blush, possibly in a bath scene.",
+    "_cached": false
+  },
+  "comedy\\nami_nocc_scene002.mp4": {
+    "character": "Nami",
+    "anime": "One Piece",
+    "best_category": "fights",
+    "description": "Nami holds her Clima-Tact with an intense expression as Pedro and Carrot are seen in the background during a confrontation.",
+    "_cached": false
+  },
+  "comedy\\nami_nocc_scene003.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "comedy\\nami_nocc_scene004.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "comedy\\nami_nocc_scene005.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "comedy\\nami_nocc_scene006.mp4": {
+    "character": "Nami",
+    "anime": "One Piece",
+    "best_category": "comedy",
+    "description": "Nami gives a mischievous smirk, likely anticipating a clever plan or a funny outcome.",
+    "_cached": false
+  },
+  "comedy\\nami_nocc_scene007.mp4": {
+    "error": "Gemini Vision API error (503): {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "_cached": false
+  },
+  "comedy\\nami_nocc_scene008.mp4": {
+    "character": "Nami, Sanji, Usopp",
+    "anime": "One Piece Film: Gold",
+    "best_category": "comedy",
+    "description": "Nami, Sanji, and Usopp are seen in their white suits within the golden halls of Gran Tesoro, with Usopp looking surprised.",
+    "_cached": false
+  },
+  "fights\\broll_fights.mp4": {
+    "character": "Kyojuro Rengoku",
+    "anime": "Demon Slayer: Kimetsu no Yaiba",
+    "best_category": "fights",
+    "description": "Kyojuro Rengoku unleashes a powerful Flame Breathing technique during an intense battle.",
+    "_cached": false
+  },
+  "fights\\Gojo scenepack.mp4": {
+    "error": "Gemini Vision API error (503): {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "_cached": false
+  },
+  "fights\\goku4k_scene001.mp4": {
+    "character": "Goku",
+    "anime": "Dragon Ball Super",
+    "best_category": "power_ups",
+    "description": "Goku in his Ultra Instinct form, emanating a powerful white, purple, and blue aura.",
+    "_cached": false
+  },
+  "fights\\goku4k_scene002.mp4": {
+    "character": "Goku",
+    "anime": "Dragon Ball Super",
+    "best_category": "power_ups",
+    "description": "Goku in his Super Saiyan God form reaches out with a serious expression in space.",
+    "_cached": false
+  },
+  "fights\\goku4k_scene003.mp4": {
+    "character": "Son Goku",
+    "anime": "Dragon Ball Super",
+    "best_category": "fights",
+    "description": "Son Goku with a serious expression, wearing a blue winter jacket, ready for battle in a snowy environment.",
+    "_cached": false
+  },
+  "fights\\goku4k_scene004.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene005.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene006.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene007.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene008.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene009.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene010.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene011.mp4": {
+    "character": "Goku",
+    "anime": "Dragon Ball Super",
+    "best_category": "fights",
+    "description": "Goku in his orange gi assumes a combat-ready stance with a determined expression.",
+    "_cached": false
+  },
+  "fights\\goku4k_scene012.mp4": {
+    "character": "Goku and Frieza",
+    "anime": "Dragon Ball Super",
+    "best_category": "fights",
+    "description": "Goku in Super Saiyan Blue form is being punched by Golden Frieza during an intense battle.",
+    "_cached": false
+  },
+  "fights\\goku4k_scene013.mp4": {
+    "character": "Goku",
+    "anime": "Dragon Ball Super",
+    "best_category": "power_ups",
+    "description": "Goku in his Ultra Instinct form, with a serious expression and a shimmering blue aura.",
+    "_cached": false
+  },
+  "fights\\goku4k_scene014.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene015.mp4": {
+    "character": "Goku and Vegeta",
+    "anime": "Dragon Ball Super",
+    "best_category": "fights",
+    "description": "Goku and Vegeta in Super Saiyan Blue forms, ready for battle with energy radiating around them.",
+    "_cached": false
+  },
+  "fights\\goku4k_scene016.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene017.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene018.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene019.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene020.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene021.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene022.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene023.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene024.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene025.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene026.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene027.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene028.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene029.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene030.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene031.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene032.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene033.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene034.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene035.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene036.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene037.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene038.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene039.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene040.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene041.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene042.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene043.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene044.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene045.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene046.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene047.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene048.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene049.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene050.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene051.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene052.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene053.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene054.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene055.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene056.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene057.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene058.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene059.mp4": {
+    "error": "Gemini Vision API error (503): {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"The service is currently unavailable.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "_cached": false
+  },
+  "fights\\goku4k_scene060.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene061.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene062.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene063.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene064.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene065.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene066.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene067.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene068.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene069.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene070.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene071.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene072.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene073.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\goku4k_scene074.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_cc_scene001.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_cc_scene002.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_cc_scene003.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_cc_scene004.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_cc_scene005.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_cc_scene006.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_cc_scene007.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_cc_scene008.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_cc_scene009.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_cc_scene010.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_cc_scene011.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_cc_scene012.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_cc_scene013.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_cc_scene014.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_cc_scene015.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_cc_scene016.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_cc_scene017.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_cc_scene018.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_cc_scene019.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_cc_scene020.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_cc_scene021.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_cc_scene022.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_cc_scene023.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_cc_scene024.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_cc_scene025.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_cc_scene026.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_cc_scene027.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_cc_scene028.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_cc_scene029.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_cc_scene030.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_cc_scene031.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_cc_scene032.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_cc_scene033.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_cc_scene034.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_cc_scene035.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_cc_scene036.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_cc_scene037.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_cc_scene038.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_cc_scene039.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_cc_scene040.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_cc_scene041.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_cc_scene042.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_cc_scene043.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_dark_scene001.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_dark_scene002.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_dark_scene003.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_dark_scene004.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_dark_scene005.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_dark_scene006.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_dark_scene007.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_dark_scene008.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_dark_scene009.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_dark_scene010.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_dark_scene011.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_dark_scene012.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_dark_scene013.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_dark_scene014.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_dark_scene015.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_dark_scene016.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_dark_scene017.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_dark_scene018.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_dark_scene019.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_dark_scene020.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_dark_scene021.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_dark_scene022.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_dark_scene023.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_dark_scene024.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_dark_scene025.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_dark_scene026.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_dark_scene027.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_dark_scene028.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_dark_scene029.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_dark_scene030.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_dark_scene031.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_dark_scene032.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_dark_scene033.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_dark_scene034.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_dark_scene035.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_dark_scene036.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_dark_scene037.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_dark_scene038.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_dark_scene039.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_dark_scene040.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_dark_scene041.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_nocc_scene001.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_nocc_scene002.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_nocc_scene003.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_nocc_scene004.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_nocc_scene005.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_nocc_scene006.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_nocc_scene007.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_nocc_scene008.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_nocc_scene009.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_nocc_scene010.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_nocc_scene011.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_nocc_scene012.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_nocc_scene013.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_nocc_scene014.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_nocc_scene015.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_nocc_scene016.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_nocc_scene017.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_nocc_scene018.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_nocc_scene019.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_nocc_scene020.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_nocc_scene021.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_nocc_scene022.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_nocc_scene023.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_nocc_scene024.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_nocc_scene025.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_nocc_scene026.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_nocc_scene027.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_nocc_scene028.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_nocc_scene029.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_nocc_scene030.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_nocc_scene031.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_nocc_scene032.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_nocc_scene033.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_nocc_scene034.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  },
+  "fights\\jjk_nocc_scene035.mp4": {
+    "error": "Gemini Vision API error (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a",
+    "_cached": false
+  }
+}

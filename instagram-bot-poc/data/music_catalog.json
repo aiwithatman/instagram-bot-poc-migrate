@@ -1,0 +1,28 @@
+{
+  "source": "mixkit.co",
+  "license": "Mixkit Free License — royalty-free for social/video use",
+  "tags": {
+    "cinematic": ["614", "871", "671", "676", "466", "188", "759", "522", "184", "680", "607", "615", "677", "13", "140"],
+    "epic": ["322", "51", "706", "676", "680"],
+    "piano": ["32", "738", "493", "657", "659", "682", "587", "39", "839", "601", "288", "749"],
+    "orchestral": ["587", "680", "724", "679", "678", "672", "114", "606", "270", "272", "743", "543", "552", "100"],
+    "adventure": ["871", "676", "680", "677", "679", "678", "686"],
+    "dramatic": ["493", "614", "871", "676", "51", "601", "688", "714", "680", "52", "599", "677", "168", "76", "41"],
+    "action": ["676", "51", "680", "677", "1068", "126", "706", "679", "157", "80", "678", "686", "47", "998", "136"],
+    "rock": ["51", "52", "1091", "1068", "817", "1117", "851", "47", "998", "591", "78", "50", "1133", "1157", "1105"],
+    "fantasy": ["32", "31", "660", "93"],
+    "trailer": ["51", "706", "53", "47", "956", "957"],
+    "drums": ["32", "738", "493", "130", "623", "443", "400", "132", "872", "695", "989", "371", "1210", "51", "39"]
+  },
+  "preset_tags": {
+    "kaiju": ["action", "epic", "trailer", "drums"],
+    "frieren": ["piano", "orchestral", "fantasy", "cinematic"],
+    "big3": ["adventure", "epic", "orchestral", "cinematic"],
+    "elbaph": ["dramatic", "orchestral", "cinematic"],
+    "brook": ["piano", "orchestral", "dramatic"],
+    "jjk": ["action", "epic", "dramatic", "trailer"],
+    "dandadan": ["rock", "action", "adventure"],
+    "boruto": ["adventure", "action", "epic", "rock"],
+    "one_piece": ["adventure", "orchestral", "epic", "cinematic"]
+  }
+}

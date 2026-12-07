@@ -1,0 +1,952 @@
+[
+  {
+    "title": "Tomorrow's Joe 2",
+    "genre": "Action, Drama",
+    "score": 88,
+    "popularity": 21397,
+    "status": "FINISHED",
+    "episodes": 47
+  },
+  {
+    "title": "Sound! Euphonium 3",
+    "genre": "Drama, Music",
+    "score": 87,
+    "popularity": 35614,
+    "status": "FINISHED",
+    "episodes": 13
+  },
+  {
+    "title": "Journal with Witch",
+    "genre": "Drama, Slice of Life",
+    "score": 87,
+    "popularity": 47970,
+    "status": "FINISHED",
+    "episodes": 13
+  },
+  {
+    "title": "Kingdom Season 3",
+    "genre": "Action",
+    "score": 86,
+    "popularity": 26234,
+    "status": "FINISHED",
+    "episodes": 26
+  },
+  {
+    "title": "Umamusume: Cinderella Gray 2nd Cour",
+    "genre": "Drama, Sports",
+    "score": 86,
+    "popularity": 28063,
+    "status": "FINISHED",
+    "episodes": 10
+  },
+  {
+    "title": "ARIA The ORIGINATION",
+    "genre": "Fantasy, Sci-Fi",
+    "score": 86,
+    "popularity": 36370,
+    "status": "FINISHED",
+    "episodes": 13
+  },
+  {
+    "title": "Kingdom Season 5",
+    "genre": "Action",
+    "score": 85,
+    "popularity": 15057,
+    "status": "FINISHED",
+    "episodes": 13
+  },
+  {
+    "title": "Kingdom Season 4",
+    "genre": "Action",
+    "score": 85,
+    "popularity": 19013,
+    "status": "FINISHED",
+    "episodes": 26
+  },
+  {
+    "title": "Natsume's Book of Friends Season 4",
+    "genre": "Drama, Fantasy",
+    "score": 85,
+    "popularity": 48576,
+    "status": "FINISHED",
+    "episodes": 13
+  },
+  {
+    "title": "Umamusume: Cinderella Gray",
+    "genre": "Drama, Sports",
+    "score": 85,
+    "popularity": 45386,
+    "status": "FINISHED",
+    "episodes": 13
+  },
+  {
+    "title": "Natsume's Book of Friends Season 6",
+    "genre": "Drama, Fantasy",
+    "score": 85,
+    "popularity": 39751,
+    "status": "FINISHED",
+    "episodes": 11
+  },
+  {
+    "title": "Chihayafuru 3",
+    "genre": "Drama, Romance",
+    "score": 85,
+    "popularity": 44708,
+    "status": "FINISHED",
+    "episodes": 24
+  },
+  {
+    "title": "Kingdom Season 6",
+    "genre": "Action",
+    "score": 84,
+    "popularity": 9888,
+    "status": "FINISHED",
+    "episodes": 13
+  },
+  {
+    "title": "Natsume's Book of Friends Season 7",
+    "genre": "Drama, Fantasy",
+    "score": 84,
+    "popularity": 15594,
+    "status": "FINISHED",
+    "episodes": 12
+  },
+  {
+    "title": "Natsume's Book of Friends Season 5",
+    "genre": "Drama, Fantasy",
+    "score": 84,
+    "popularity": 39705,
+    "status": "FINISHED",
+    "episodes": 11
+  },
+  {
+    "title": "Natsume's Book of Friends Season 3",
+    "genre": "Drama, Fantasy",
+    "score": 84,
+    "popularity": 48633,
+    "status": "FINISHED",
+    "episodes": 13
+  },
+  {
+    "title": "Ghost in the Shell: Stand Alone Complex 2nd GIG",
+    "genre": "Action, Mystery",
+    "score": 84,
+    "popularity": 44087,
+    "status": "FINISHED",
+    "episodes": 26
+  },
+  {
+    "title": "Umamusume: Pretty Derby Season 2",
+    "genre": "Drama, Slice of Life",
+    "score": 83,
+    "popularity": 45869,
+    "status": "FINISHED",
+    "episodes": 13
+  },
+  {
+    "title": "Medalist Season 2",
+    "genre": "Drama, Psychological",
+    "score": 83,
+    "popularity": 18805,
+    "status": "FINISHED",
+    "episodes": 9
+  },
+  {
+    "title": "Medalist",
+    "genre": "Drama, Psychological",
+    "score": 83,
+    "popularity": 39992,
+    "status": "FINISHED",
+    "episodes": 13
+  },
+  {
+    "title": "Space Brothers",
+    "genre": "Comedy, Sci-Fi",
+    "score": 83,
+    "popularity": 48758,
+    "status": "FINISHED",
+    "episodes": 99
+  },
+  {
+    "title": "Non Non Biyori Nonstop",
+    "genre": "Comedy, Slice of Life",
+    "score": 83,
+    "popularity": 40489,
+    "status": "FINISHED",
+    "episodes": 12
+  },
+  {
+    "title": "IDOLiSH7 Third BEAT! Part 2",
+    "genre": "Drama, Music",
+    "score": 83,
+    "popularity": 5356,
+    "status": "FINISHED",
+    "episodes": 17
+  },
+  {
+    "title": "Major S5",
+    "genre": "Comedy, Drama",
+    "score": 83,
+    "popularity": 13524,
+    "status": "FINISHED",
+    "episodes": 25
+  },
+  {
+    "title": "Ace of the Diamond Second Season",
+    "genre": "Sports",
+    "score": 82,
+    "popularity": 32310,
+    "status": "FINISHED",
+    "episodes": 51
+  },
+  {
+    "title": "Golden Kamuy Final Season",
+    "genre": "Action, Adventure",
+    "score": 82,
+    "popularity": 20913,
+    "status": "FINISHED",
+    "episodes": 13
+  },
+  {
+    "title": "Ace of the Diamond act II",
+    "genre": "Sports",
+    "score": 82,
+    "popularity": 26536,
+    "status": "FINISHED",
+    "episodes": 52
+  },
+  {
+    "title": "World Trigger 3rd Season",
+    "genre": "Action, Sci-Fi",
+    "score": 82,
+    "popularity": 36175,
+    "status": "FINISHED",
+    "episodes": 14
+  },
+  {
+    "title": "Symphogear XV",
+    "genre": "Action, Drama",
+    "score": 82,
+    "popularity": 18707,
+    "status": "FINISHED",
+    "episodes": 13
+  },
+  {
+    "title": "BanG Dream! It's MyGO!!!!!",
+    "genre": "Drama, Music",
+    "score": 82,
+    "popularity": 21497,
+    "status": "FINISHED",
+    "episodes": 13
+  },
+  {
+    "title": "Botan Kamiina Fully Blossoms When Drunk",
+    "genre": "Romance, Slice of Life",
+    "score": 82,
+    "popularity": 33761,
+    "status": "FINISHED",
+    "episodes": 12
+  },
+  {
+    "title": "Grand Blue Dreaming Season 3",
+    "genre": "Comedy, Slice of Life",
+    "score": 82,
+    "popularity": 34141,
+    "status": "RELEASING",
+    "episodes": 12
+  },
+  {
+    "title": "Lady Oscar: The Rose of Versailles",
+    "genre": "Adventure, Drama",
+    "score": 82,
+    "popularity": 33923,
+    "status": "FINISHED",
+    "episodes": 40
+  },
+  {
+    "title": "Major S6",
+    "genre": "Comedy, Drama",
+    "score": 82,
+    "popularity": 12525,
+    "status": "FINISHED",
+    "episodes": 25
+  },
+  {
+    "title": "Cross Game",
+    "genre": "Comedy, Drama",
+    "score": 81,
+    "popularity": 28946,
+    "status": "FINISHED",
+    "episodes": 50
+  },
+  {
+    "title": "Ave Mujica - The Die is Cast -",
+    "genre": "Drama, Music",
+    "score": 81,
+    "popularity": 19798,
+    "status": "FINISHED",
+    "episodes": 13
+  },
+  {
+    "title": "Space Dandy 2",
+    "genre": "Comedy, Sci-Fi",
+    "score": 81,
+    "popularity": 44323,
+    "status": "FINISHED",
+    "episodes": 13
+  },
+  {
+    "title": "You and I Are Polar Opposites Season 2",
+    "genre": "Comedy, Drama",
+    "score": 81,
+    "popularity": 46194,
+    "status": "RELEASING",
+    "episodes": 13
+  },
+  {
+    "title": "ARIA The NATURAL",
+    "genre": "Fantasy, Sci-Fi",
+    "score": 81,
+    "popularity": 24443,
+    "status": "FINISHED",
+    "episodes": 26
+  },
+  {
+    "title": "Tomorrow's Joe",
+    "genre": "Action, Drama",
+    "score": 81,
+    "popularity": 39006,
+    "status": "FINISHED",
+    "episodes": 79
+  },
+  {
+    "title": "Jaadugar: A Witch in Mongolia",
+    "genre": "Drama",
+    "score": 81,
+    "popularity": 32750,
+    "status": "RELEASING",
+    "episodes": null
+  },
+  {
+    "title": "Initial D Final Stage",
+    "genre": "Action, Sports",
+    "score": 81,
+    "popularity": 39612,
+    "status": "FINISHED",
+    "episodes": 4
+  },
+  {
+    "title": "Princess Tutu",
+    "genre": "Drama, Fantasy",
+    "score": 81,
+    "popularity": 46169,
+    "status": "FINISHED",
+    "episodes": 38
+  },
+  {
+    "title": "IDOLiSH7 Third BEAT!",
+    "genre": "Drama, Music",
+    "score": 81,
+    "popularity": 7918,
+    "status": "FINISHED",
+    "episodes": 13
+  },
+  {
+    "title": "Silver Spoon Season 2",
+    "genre": "Comedy, Drama",
+    "score": 81,
+    "popularity": 32902,
+    "status": "FINISHED",
+    "episodes": 11
+  },
+  {
+    "title": "Black Butler: Emerald Witch Arc",
+    "genre": "Action, Fantasy",
+    "score": 81,
+    "popularity": 22300,
+    "status": "FINISHED",
+    "episodes": 13
+  },
+  {
+    "title": "Golden Kamuy Season 4",
+    "genre": "Action, Adventure",
+    "score": 81,
+    "popularity": 35886,
+    "status": "FINISHED",
+    "episodes": 13
+  },
+  {
+    "title": "IDOLiSH7 Second BEAT!",
+    "genre": "Comedy, Drama",
+    "score": 81,
+    "popularity": 11458,
+    "status": "FINISHED",
+    "episodes": 15
+  },
+  {
+    "title": "Tsurune - The Linking Shot -",
+    "genre": "Drama, Slice of Life",
+    "score": 81,
+    "popularity": 19650,
+    "status": "FINISHED",
+    "episodes": 13
+  },
+  {
+    "title": "SHOSHIMIN: How to become Ordinary Season 2",
+    "genre": "Mystery, Psychological",
+    "score": 81,
+    "popularity": 23541,
+    "status": "FINISHED",
+    "episodes": 12
+  },
+  {
+    "title": "Anne of Green Gables",
+    "genre": "Drama, Slice of Life",
+    "score": 80,
+    "popularity": 16966,
+    "status": "FINISHED",
+    "episodes": 50
+  },
+  {
+    "title": "The Duke of Death and His Maid Season 3",
+    "genre": "Comedy, Drama",
+    "score": 80,
+    "popularity": 22190,
+    "status": "FINISHED",
+    "episodes": 12
+  },
+  {
+    "title": "Toilet-Bound Hanako-kun Season 2 Part 2",
+    "genre": "Action, Comedy",
+    "score": 80,
+    "popularity": 21175,
+    "status": "FINISHED",
+    "episodes": 12
+  },
+  {
+    "title": "Major S3",
+    "genre": "Drama, Sports",
+    "score": 80,
+    "popularity": 13593,
+    "status": "FINISHED",
+    "episodes": 26
+  },
+  {
+    "title": "CITY THE ANIMATION",
+    "genre": "Comedy, Slice of Life",
+    "score": 80,
+    "popularity": 46016,
+    "status": "FINISHED",
+    "episodes": 13
+  },
+  {
+    "title": "Kingdom Season 2",
+    "genre": "Action",
+    "score": 80,
+    "popularity": 28248,
+    "status": "FINISHED",
+    "episodes": 39
+  },
+  {
+    "title": "NieR:Automata Ver1.1a Cour 2",
+    "genre": "Action, Drama",
+    "score": 80,
+    "popularity": 36172,
+    "status": "FINISHED",
+    "episodes": 12
+  },
+  {
+    "title": "Initial D 4th Stage",
+    "genre": "Action, Drama",
+    "score": 80,
+    "popularity": 49625,
+    "status": "FINISHED",
+    "episodes": 24
+  },
+  {
+    "title": "Little Busters! Refrain",
+    "genre": "Drama, Mystery",
+    "score": 80,
+    "popularity": 35454,
+    "status": "FINISHED",
+    "episodes": 13
+  },
+  {
+    "title": "Erin",
+    "genre": "Drama, Fantasy",
+    "score": 80,
+    "popularity": 24205,
+    "status": "FINISHED",
+    "episodes": 50
+  },
+  {
+    "title": "Nodame Cantabile Finale",
+    "genre": "Comedy, Music",
+    "score": 80,
+    "popularity": 21335,
+    "status": "FINISHED",
+    "episodes": 11
+  },
+  {
+    "title": "Turn A Gundam",
+    "genre": "Action, Adventure",
+    "score": 80,
+    "popularity": 21206,
+    "status": "FINISHED",
+    "episodes": 50
+  },
+  {
+    "title": "Welcome to Demon School! Iruma-kun Season 4",
+    "genre": "Comedy, Fantasy",
+    "score": 80,
+    "popularity": 38176,
+    "status": "RELEASING",
+    "episodes": 24
+  },
+  {
+    "title": "Hidamari Sketch x Honeycomb",
+    "genre": "Comedy, Slice of Life",
+    "score": 80,
+    "popularity": 8927,
+    "status": "FINISHED",
+    "episodes": 12
+  },
+  {
+    "title": "xxxHOLiC◆Kei",
+    "genre": "Comedy, Drama",
+    "score": 80,
+    "popularity": 23432,
+    "status": "FINISHED",
+    "episodes": 13
+  },
+  {
+    "title": "The Eccentric Family 2",
+    "genre": "Comedy, Drama",
+    "score": 80,
+    "popularity": 19073,
+    "status": "FINISHED",
+    "episodes": 12
+  },
+  {
+    "title": "Major S1",
+    "genre": "Comedy, Drama",
+    "score": 80,
+    "popularity": 22957,
+    "status": "FINISHED",
+    "episodes": 26
+  },
+  {
+    "title": "Major S4",
+    "genre": "Comedy, Drama",
+    "score": 80,
+    "popularity": 12874,
+    "status": "FINISHED",
+    "episodes": 26
+  },
+  {
+    "title": "The 100 Girlfriends Who Really, Really, Really, Really, REALLY Love You Season 3",
+    "genre": "Comedy, Ecchi",
+    "score": 80,
+    "popularity": 32482,
+    "status": "RELEASING",
+    "episodes": null
+  },
+  {
+    "title": "Apocalypse Hotel",
+    "genre": "Comedy, Sci-Fi",
+    "score": 80,
+    "popularity": 37421,
+    "status": "FINISHED",
+    "episodes": 12
+  },
+  {
+    "title": "Thunderbolt Fantasy Sword Seekers 2",
+    "genre": "Action, Drama",
+    "score": 80,
+    "popularity": 2727,
+    "status": "FINISHED",
+    "episodes": 13
+  },
+  {
+    "title": "World Trigger 2nd Season",
+    "genre": "Action, Sci-Fi",
+    "score": 80,
+    "popularity": 45323,
+    "status": "FINISHED",
+    "episodes": 12
+  },
+  {
+    "title": "Romeo's Blue Skies",
+    "genre": "Adventure, Drama",
+    "score": 80,
+    "popularity": 13857,
+    "status": "FINISHED",
+    "episodes": 33
+  },
+  {
+    "title": "Laid-Back Camp Season 3",
+    "genre": "Comedy, Slice of Life",
+    "score": 80,
+    "popularity": 36672,
+    "status": "FINISHED",
+    "episodes": 12
+  },
+  {
+    "title": "Blue Exorcist -The Blue Night Saga-",
+    "genre": "Action, Fantasy",
+    "score": 80,
+    "popularity": 27744,
+    "status": "FINISHED",
+    "episodes": 12
+  },
+  {
+    "title": "Mobile Suit GUNDAM Iron Blooded Orphans 2",
+    "genre": "Action, Drama",
+    "score": 80,
+    "popularity": 38331,
+    "status": "FINISHED",
+    "episodes": 25
+  },
+  {
+    "title": "Lupin the 3rd Part V",
+    "genre": "Action, Adventure",
+    "score": 79,
+    "popularity": 14555,
+    "status": "FINISHED",
+    "episodes": 24
+  },
+  {
+    "title": "Thunderbolt Fantasy: Sword Travels in the East",
+    "genre": "Action, Drama",
+    "score": 79,
+    "popularity": 5642,
+    "status": "FINISHED",
+    "episodes": 13
+  },
+  {
+    "title": "There's No Freaking Way I'll Be Your Lover! Unless… ~Next Shine~",
+    "genre": "Comedy, Romance",
+    "score": 79,
+    "popularity": 21839,
+    "status": "FINISHED",
+    "episodes": 5
+  },
+  {
+    "title": "Major S2",
+    "genre": "Comedy, Drama",
+    "score": 79,
+    "popularity": 14264,
+    "status": "FINISHED",
+    "episodes": 26
+  },
+  {
+    "title": "R.O.D -THE TV-",
+    "genre": "Action, Drama",
+    "score": 79,
+    "popularity": 17275,
+    "status": "FINISHED",
+    "episodes": 26
+  },
+  {
+    "title": "Major S2",
+    "genre": "Comedy, Drama",
+    "score": 79,
+    "popularity": 14264,
+    "status": "FINISHED",
+    "episodes": 26
+  },
+  {
+    "title": "Toilet-bound Hanako-kun Season 2",
+    "genre": "Action, Comedy",
+    "score": 79,
+    "popularity": 39098,
+    "status": "FINISHED",
+    "episodes": 12
+  },
+  {
+    "title": "Ojamajo Doremi Dokkaan!",
+    "genre": "Comedy, Drama",
+    "score": 79,
+    "popularity": 6032,
+    "status": "FINISHED",
+    "episodes": 51
+  },
+  {
+    "title": "Initial D Fifth Stage",
+    "genre": "Action, Drama",
+    "score": 79,
+    "popularity": 41545,
+    "status": "FINISHED",
+    "episodes": 14
+  },
+  {
+    "title": "Ace of the Diamond act II -Second Season-",
+    "genre": "Sports",
+    "score": 79,
+    "popularity": 8834,
+    "status": "FINISHED",
+    "episodes": 13
+  },
+  {
+    "title": "The Ancient Magus' Bride Season 2 Part 2",
+    "genre": "Drama, Fantasy",
+    "score": 79,
+    "popularity": 35955,
+    "status": "FINISHED",
+    "episodes": 12
+  },
+  {
+    "title": "SHADOWS HOUSE 2nd Season",
+    "genre": "Fantasy, Horror",
+    "score": 79,
+    "popularity": 44958,
+    "status": "FINISHED",
+    "episodes": 12
+  },
+  {
+    "title": "Honey and Clover II",
+    "genre": "Drama, Romance",
+    "score": 79,
+    "popularity": 20028,
+    "status": "FINISHED",
+    "episodes": 12
+  },
+  {
+    "title": "Hidamari Sketch x Hoshimittsu",
+    "genre": "Comedy, Slice of Life",
+    "score": 79,
+    "popularity": 9467,
+    "status": "FINISHED",
+    "episodes": 12
+  },
+  {
+    "title": "Moribito: Guardian of the Spirit",
+    "genre": "Action, Adventure",
+    "score": 79,
+    "popularity": 44487,
+    "status": "FINISHED",
+    "episodes": 26
+  },
+  {
+    "title": "Gungrave",
+    "genre": "Action, Drama",
+    "score": 79,
+    "popularity": 41184,
+    "status": "FINISHED",
+    "episodes": 26
+  },
+  {
+    "title": "Heartcatch Precure!",
+    "genre": "Action, Comedy",
+    "score": 79,
+    "popularity": 14130,
+    "status": "FINISHED",
+    "episodes": 49
+  },
+  {
+    "title": "Mobile Suit Gundam: The Origin - Advent of the Red Comet",
+    "genre": "Action, Mecha",
+    "score": 79,
+    "popularity": 9137,
+    "status": "FINISHED",
+    "episodes": 13
+  },
+  {
+    "title": "Birdy the Mighty: Decode 02",
+    "genre": "Action, Comedy",
+    "score": 79,
+    "popularity": 12847,
+    "status": "FINISHED",
+    "episodes": 12
+  },
+  {
+    "title": "Ruri Rocks",
+    "genre": "Adventure, Slice of Life",
+    "score": 79,
+    "popularity": 41080,
+    "status": "FINISHED",
+    "episodes": 13
+  },
+  {
+    "title": "Akane-banashi",
+    "genre": "Drama",
+    "score": 79,
+    "popularity": 37762,
+    "status": "FINISHED",
+    "episodes": 12
+  },
+  {
+    "title": "Nobody's Boy Remi",
+    "genre": "Adventure, Drama",
+    "score": 79,
+    "popularity": 7575,
+    "status": "FINISHED",
+    "episodes": 51
+  },
+  {
+    "title": "New PANTY & STOCKING with GARTERBELT",
+    "genre": "Action, Comedy",
+    "score": 79,
+    "popularity": 37942,
+    "status": "FINISHED",
+    "episodes": 13
+  },
+  {
+    "title": "Moomin",
+    "genre": "Adventure, Comedy",
+    "score": 79,
+    "popularity": 10234,
+    "status": "FINISHED",
+    "episodes": 78
+  },
+  {
+    "title": "Odd Taxi",
+    "genre": "Mystery",
+    "hook": "The detective story nobody saw coming"
+  },
+  {
+    "title": "Link Click",
+    "genre": "Thriller",
+    "hook": "Time travel meets photography — mind-bending"
+  },
+  {
+    "title": "Ranking of Kings",
+    "genre": "Fantasy",
+    "hook": "The deaf king who conquered everyone's hearts"
+  },
+  {
+    "title": "Vivy: Fluorite Eye's Song",
+    "genre": "Sci-Fi",
+    "hook": "AI singer fights to change the future"
+  },
+  {
+    "title": "86 EIGHTY-SIX",
+    "genre": "War",
+    "hook": "The war nobody was supposed to know about"
+  },
+  {
+    "title": "Sonny Boy",
+    "genre": "Sci-Fi",
+    "hook": "Students drifting through dimensions"
+  },
+  {
+    "title": "To Your Eternity",
+    "genre": "Drama",
+    "hook": "An immortal being learns what it means to live"
+  },
+  {
+    "title": "Mushishi",
+    "genre": "Supernatural",
+    "hook": "The most peaceful anime you've never seen"
+  },
+  {
+    "title": "Barakamon",
+    "genre": "Slice of Life",
+    "hook": "A calligrapher finding himself on a rural island"
+  },
+  {
+    "title": "Silver Spoon",
+    "genre": "Slice of Life",
+    "hook": "A city kid becomes a farmer — Gintama creator's other masterpiece"
+  },
+  {
+    "title": "Run with the Wind",
+    "genre": "Sports",
+    "hook": "Track and field anime that hits different"
+  },
+  {
+    "title": "Psycho-Pass",
+    "genre": "Sci-Fi",
+    "hook": "When AI decides if you're a criminal"
+  },
+  {
+    "title": "Black Lagoon",
+    "genre": "Action",
+    "hook": "Corporate mercenary life in Southeast Asia"
+  },
+  {
+    "title": "Baccano!",
+    "genre": "Mystery",
+    "hook": "Immortal gangsters on a train — nonlinear perfection"
+  },
+  {
+    "title": "Durarara!!",
+    "genre": "Action",
+    "hook": "Ikebukuro's underground comes alive"
+  },
+  {
+    "title": "The Ancient Magus' Bride",
+    "genre": "Fantasy",
+    "hook": "A girl sold to a beast-headed mage"
+  },
+  {
+    "title": "Made in Abyss",
+    "genre": "Adventure",
+    "hook": "The cutest anime with the darkest world"
+  },
+  {
+    "title": "Land of the Lustrous",
+    "genre": "Sci-Fi",
+    "hook": "Gem creatures fighting an existential threat"
+  },
+  {
+    "title": "Ping Pong the Animation",
+    "genre": "Sports",
+    "hook": "The most human sports anime ever made"
+  },
+  {
+    "title": "Monster",
+    "genre": "Thriller",
+    "hook": "A doctor hunting his own creation"
+  },
+  {
+    "title": "Paranoia Agent",
+    "genre": "Psychological",
+    "hook": "Societal breakdown through a serial attacker"
+  },
+  {
+    "title": "Texhnolyze",
+    "genre": "Sci-Fi",
+    "hook": "Cyberpunk dystopia at its bleakest"
+  },
+  {
+    "title": "Haibane Renmei",
+    "genre": "Supernatural",
+    "hook": "Angels in a walled town — mystery of existence"
+  },
+  {
+    "title": "Mawaru Penguindrum",
+    "genre": "Psychological",
+    "hook": "Fate, penguins, and the meaning of life"
+  },
+  {
+    "title": "Shouwa Genroku Rakugo Shinjuu",
+    "genre": "Drama",
+    "hook": "The art of Japanese storytelling — breathtaking drama"
+  },
+  {
+    "title": "Katanagatari",
+    "genre": "Action",
+    "hook": "12 swords, 12 episodes, one masterpiece"
+  },
+  {
+    "title": "Gankutsuou: The Count of Monte Cristo",
+    "genre": "Sci-Fi",
+    "hook": "The greatest revenge story — in space"
+  },
+  {
+    "title": "Legend of the Galactic Heroes",
+    "genre": "Sci-Fi",
+    "hook": "The space opera that makes Star Wars look small"
+  },
+  {
+    "title": "Texhnolyze",
+    "genre": "Sci-Fi",
+    "hook": "Cyberpunk that makes Blade Runner look cheerful"
+  },
+  {
+    "title": "Serial Experiments Lain",
+    "genre": "Psychological",
+    "hook": "The internet before the internet existed"
+  }
+]

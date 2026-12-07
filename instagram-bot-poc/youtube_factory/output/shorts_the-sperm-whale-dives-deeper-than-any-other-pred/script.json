@@ -1,0 +1,22 @@
+{
+  "title": "The Sperm Whale: Deepest Ocean Predator",
+  "hook": "The sperm whale dives over two kilometers deep, into crushing darkness, chasing prey no other mammal can reach. It holds its breath for over an hour.",
+  "scenes": [
+    {
+      "narration": "Its body is built for extremes. Lungs collapse to avoid nitrogen sickness. Blood and muscle store oxygen. It withstands pressures over 200 times that at the surface, silently descending.",
+      "visual": "POV from below, looking up at a colossal whale descending into deepening blue, light fading to near blackness.",
+      "stock": "sperm whale dive, deep ocean whale, whale underwater"
+    },
+    {
+      "narration": "In the abyss, eyes are useless. The whale emits powerful clicks, mapping the darkness with sound. Its target: elusive giant squid, lurking in the crushing depths, a battle of titans.",
+      "visual": "Close-up on a whale's head, emitting sound waves, subtle light from echolocation highlighting a massive squid silhouette.",
+      "stock": "sperm whale echolocation, giant squid deep sea, whale hunting squid"
+    },
+    {
+      "narration": "A massive oil-filled organ in its head helps focus sound and control buoyancy. Its lower jaw, lined with huge teeth, snaps shut on fleeing prey, a perfect predator in an alien world.",
+      "visual": "Side profile of a sperm whale's head, showing its massive forehead and jaw, with slight bioluminescence in the background.",
+      "stock": "sperm whale head, spermaceti organ, whale teeth close up"
+    }
+  ],
+  "outro": "This deep-sea hunter defies all expectations. Subscribe for more facts."
+}

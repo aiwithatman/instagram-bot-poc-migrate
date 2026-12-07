@@ -1,0 +1,58 @@
+{
+  "display_name": "Anime News Daily 🇮🇳",
+  "handle": "your_animenews",
+  "signature": "— Anime News Daily",
+  "core_hashtags": [
+    "#anime",
+    "#animenews",
+    "#animeindia",
+    "#animecommunity",
+    "#otaku",
+    "#weeb"
+  ],
+  "reel_hashtags": ["#reels", "#animeedit"],
+  "debate_hashtags": ["#animedebate"],
+  "spoiler_hashtags": ["#spoiler", "#animespoilers"],
+  "posting_windows_ist": [
+    {"label": "morning_commute", "start": "08:00", "end": "10:00"},
+    {"label": "lunch_break", "start": "12:30", "end": "14:00"},
+    {"label": "evening_peak", "start": "19:00", "end": "22:30"}
+  ],
+  "content_mix_weekly": {
+    "reels_spoiler": 3,
+    "reels_trending": 2,
+    "feed_debate_ranking": 2,
+    "feed_news": 2,
+    "gaming_crossover": 1,
+    "stories_teaser": 2
+  },
+  "caption_hooks": [
+    "Who wins — {option_a} or {option_b}? 👇",
+    "Agree or disagree? Drop your take 👇",
+    "Save this if you're catching up! 🔖",
+    "Tag a friend who needs to see this 👇",
+    "Rank your top 3 in the comments 👇",
+    "Be honest — did this hit different? 😭👇",
+    "What's your hottest take? 👇"
+  ],
+  "comment_reply_sla_minutes": 60,
+  "comment_reply_templates": {
+    "thanks": "Appreciate you! 🙏 More drops coming — follow for daily anime news.",
+    "debate": "Love the debate 🔥 Curious what everyone else thinks — drop your pick above!",
+    "spoiler": "Glad you caught up! ⚠️ Spoiler posts every week for deep lore fans.",
+    "question": "Great question — we might cover that in the next reel 👀"
+  },
+  "visual_rules": {
+    "template": "anime_news_card_pro",
+    "palette": "PRO — dark bg, coral accent, gold badges",
+    "hero_source_priority": ["anilist", "pexels_anime_adjacent"],
+    "never": ["random non-anime stock without context", "copyrighted episode screenshots"]
+  },
+  "winning_patterns_from_analytics": [
+    "One Piece rare spoiler REELS (Brook, Elbaph) — highest reach",
+    "JJK / shonen hype reels with AniList B-roll + music",
+    "Debate/ranking posts drive comments (Genjutsu list, Lee vs Gaara)",
+    "Avoid duplicate presets same day; space reels 4+ hours apart",
+    "Feed images underperform vs reels at current follower count — lead with reels"
+  ]
+}

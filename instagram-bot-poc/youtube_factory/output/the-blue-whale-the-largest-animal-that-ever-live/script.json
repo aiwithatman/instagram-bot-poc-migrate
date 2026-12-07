@@ -1,0 +1,37 @@
+{
+  "title": "The Blue Whale: The Largest Animal That Ever Lived",
+  "hook": "What if the largest animal to ever exist still swims our oceans? Not a dinosaur, but a living leviathan. Its heart is the size of a small car. Its tongue alone weighs as much as an elephant. This is the blue whale.",
+  "scenes": [
+    {
+      "narration": "The blue whale stretches over 100 feet long, its body a streamlined torpedo of muscle and blubber. It can weigh up to 200 tons, equivalent to thirty adult elephants. This colossal size isn't just impressive; it's a testament to evolutionary success in the marine environment, allowing it to dominate the open ocean with sheer scale.",
+      "visual": "High angle, soft morning light, a blue whale's entire body visible just below the ocean surface, moving slowly.",
+      "stock": "blue whale underwater, whale surface, whale ocean, leviathan animal"
+    },
+    {
+      "narration": "Despite its immense size, the blue whale feeds on tiny krill, small crustaceans barely two inches long. It consumes up to 8,000 pounds of krill daily, engulfing massive mouthfuls of ocean water. Specialized baleen plates filter out the water, leaving behind the rich, nutrient-dense swarms of its microscopic prey.",
+      "visual": "Close-up underwater, natural light, a blue whale's mouth slightly open, showing baleen plates and a cloud of krill.",
+      "stock": "blue whale feeding, krill swarm, baleen whale, whale mouth underwater"
+    },
+    {
+      "narration": "Blue whales are among the loudest animals on Earth. Their low-frequency calls, reaching 188 decibels, are deeper than any human can hear. These powerful vocalizations travel thousands of miles through the ocean, used for communication, navigation, and finding mates across vast, open waters. It is an ocean-wide symphony.",
+      "visual": "Deep underwater, dark blue lighting, a distant blue whale silhouette, with subtle light rays suggesting sound waves emanating from it.",
+      "stock": "blue whale vocalization, whale sound waves, deep ocean, whale communication"
+    },
+    {
+      "narration": "A blue whale calf is the largest baby animal on the planet. Born weighing around 6,000 pounds and measuring 25 feet long, it gains up to 200 pounds every day. For the first six months, it drinks hundreds of liters of its mother's milk daily, growing at an astonishing rate, a rapid surge of life in the deep.",
+      "visual": "Medium shot underwater, warm tropical light, a massive mother blue whale gently nudging her much smaller, but still enormous, calf.",
+      "stock": "blue whale calf, mother whale, baby whale, whale family underwater"
+    },
+    {
+      "narration": "These majestic giants inhabit all the world's oceans, undertaking epic migrations. They journey from nutrient-rich polar feeding grounds to warmer, tropical breeding waters near the equator. Covering thousands of miles, their annual migrations are among the longest of any mammal, a testament to their incredible endurance and adaptability.",
+      "visual": "Aerial view, bright afternoon sun, a blue whale swimming alone in vast, open ocean, showing the sheer scale of its habitat.",
+      "stock": "blue whale migration, open ocean, whale swimming, vast ocean"
+    },
+    {
+      "narration": "Once hunted to near extinction in the 20th century, blue whales were decimated by commercial whaling. Today, they remain an endangered species, facing threats from ship strikes and ocean noise pollution. Conservation efforts have allowed a slow recovery, but their future still depends on human protection and understanding their crucial role in the marine ecosystem.",
+      "visual": "Low angle underwater, dramatic light from above, a single blue whale swimming away into murky distance, emphasizing vulnerability.",
+      "stock": "blue whale endangered, whale conservation, ocean pollution, whale protection"
+    }
+  ],
+  "outro": "The blue whale remains a living wonder, a symbol of Earth's unimaginable scale. Its survival is a testament to resilience. Marvels still swim. Subscribe for more facts."
+}

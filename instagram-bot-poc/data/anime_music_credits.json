@@ -1,0 +1,47 @@
+{
+  "kaiju": {
+    "track": "Abyss",
+    "artist": "YUNGBLUD",
+    "spotify_query": "YUNGBLUD Abyss Kaiju No 8"
+  },
+  "big3": {
+    "track": "We Are!",
+    "artist": "One Piece",
+    "spotify_query": "We Are One Piece opening"
+  },
+  "frieren": {
+    "track": "Anytime Anywhere",
+    "artist": "milet",
+    "spotify_query": "milet Anytime Anywhere Frieren"
+  },
+  "elbaph": {
+    "track": "Binks' Brew",
+    "artist": "One Piece",
+    "spotify_query": "Binks Brew One Piece"
+  },
+  "brook": {
+    "track": "Binks' Sake",
+    "artist": "Brook (One Piece)",
+    "spotify_query": "Binks Sake Brook One Piece"
+  },
+  "jjk": {
+    "track": "SPECIALZ",
+    "artist": "King Gnu",
+    "spotify_query": "King Gnu SPECIALZ Jujutsu Kaisen"
+  },
+  "dandadan": {
+    "track": "Otonoke",
+    "artist": "Creepy Nuts",
+    "spotify_query": "Creepy Nuts Otonoke Dandadan"
+  },
+  "boruto": {
+    "track": "Baton Road",
+    "artist": "KANA-BOON",
+    "spotify_query": "KANA-BOON Baton Road Boruto"
+  },
+  "one_piece": {
+    "track": "Over The Top",
+    "artist": "Ado",
+    "spotify_query": "Ado Over The Top One Piece"
+  }
+}

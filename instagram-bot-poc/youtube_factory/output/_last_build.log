@@ -1,0 +1,28 @@
+[1/6] Researching + writing script: The Coyote Took Over a Whole Continent
+       (resumed cached script)
+       title: The Coyote Took Over a Whole Continent
+[2/6] Generating visuals (background) + voiceover...
+  [voice] hook: cached
+  [visuals] 1/5 scene_00 <- cached
+  [visuals] 2/5 scene_01 <- cached
+  [visuals] 3/5 scene_02 <- cached
+  [voice] scene_00: cached
+  [visuals] 4/5 outro <- cached
+  [voice] scene_01: cached
+  [voice] scene_02: cached
+  [voice] outro: cached
+       runtime: 65.6s
+  [visuals] 5/5 hook <- cached
+[3/6] Assembling video (1080x1920)...
+  [assemble] rendering scene clips (Ken Burns)...
+  [assemble] synthesizing ambient score...
+  [assemble] mixing narration + score...
+  [assemble] burning captions...
+[4/6] SEO metadata...
+  [seo] reusing existing metadata.json
+[5/6] Thumbnail...
+       skipped (Shorts use an auto-selected frame)
+[6/6] Done.
+       video:     C:\Users\Ashish\Desktop\instagram-bot-poc-migrate\instagram-bot-poc\youtube_factory\output\shorts_the-coyote-took-over-a-whole-continent\video.mp4
+       metadata:  C:\Users\Ashish\Desktop\instagram-bot-poc-migrate\instagram-bot-poc\youtube_factory\output\shorts_the-coyote-took-over-a-whole-continent\metadata.json
+       elapsed:   45s

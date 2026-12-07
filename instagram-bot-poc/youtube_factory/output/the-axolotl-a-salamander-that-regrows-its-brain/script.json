@@ -1,0 +1,37 @@
+{
+  "title": "The Axolotl: A Salamander That Regrows Its Brain",
+  "hook": "What if you could lose half your brain, and simply grow it back? Meet the Mexican axolotl. It is a living master of regeneration. It heals without a single scar, defying every known rule of biology.",
+  "scenes": [
+    {
+      "narration": "Deep in the murky, high-altitude canals of Lake Xochimilco near Mexico City, a phantom swims in total darkness. This is the axolotl, an amphibian that refuses to grow up. It spends its entire life in an aquatic larval stage, retaining its feathery external gills forever.",
+      "visual": "Extreme close-up shot of an axolotl resting on dark silt, lit by a single beam of filtered green light from above.",
+      "stock": "['axolotl underwater', 'mexico lake', 'salamander gills']"
+    },
+    {
+      "narration": "Its healing powers border on the supernatural. If a predator bites off a leg, the limb returns down to the exact bone and claw. It does not just repair skin. It reconstructs complex joints, muscle fibers, and blood vessels with flawless precision every single time.",
+      "visual": "Low angle tracking shot moving past a translucent pink axolotl leg, illuminated by soft blue bioluminescence.",
+      "stock": "['axolotl swimming', 'underwater amphibian', 'freshwater animal']"
+    },
+    {
+      "narration": "The regeneration goes far deeper than mere limbs. Scientists at laboratories around the world have documented something even more astonishing. The axolotl can rebuild its own heart, portions of its spinal cord, and even significant sections of its brain.",
+      "visual": "Macro shot of feathery pink gills swaying in current, illuminated by dramatic side lighting against a black background.",
+      "stock": "['axolotl close up', 'amphibian gills', 'aquatic animal']"
+    },
+    {
+      "narration": "When injury strikes brain tissue, specialized cells rush to the wound. They revert to a stem-cell state, multiplying rapidly to fill the void. They rebuild neural pathways and restore complete cognitive function without leaving behind any fibrous scar tissue.",
+      "visual": "Wide angle shot of murky murky water reeds, moody lighting casting deep shadows across the lake bed.",
+      "stock": "axolotl ['underwater reeds', 'murky water', 'lake bed']"
+    },
+    {
+      "narration": "Evolution granted this superpower because of the harsh, predator-rich waters of its native habitat. Survival demanded an extreme adaptation. Yet ironically, in the wild today, this invincible healer faces total extinction from habitat loss and introduced fish.",
+      "visual": "Overhead shot looking down at a lone axolotl resting among dark submerged roots, illuminated by pale moonlight.",
+      "stock": "['axolotl resting', 'freshwater roots', 'endangered animal']"
+    },
+    {
+      "narration": "Captured in aquariums and research labs, the axolotl continues to unlock the deepest secrets of vertebrate healing. Medical researchers study its genetic code today, searching for the key to unlock human regeneration. Subscribe for more facts.",
+      "visual": "Close-up profile shot of an axolotl looking toward the camera, glowing under soft laboratory ultraviolet light.",
+      "stock": "['axolotl face', 'aquatic salamander', 'cute axolotl']"
+    }
+  ],
+  "outro": "Nature holds secrets we are only beginning to understand. Subscribe for more facts."
+}

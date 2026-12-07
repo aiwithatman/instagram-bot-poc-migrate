@@ -1,0 +1,37 @@
+{
+  "title": "The Pangolin Is the Most Trafficked Animal on Earth",
+  "hook": "Meet the world's most trafficked mammal. You have probably never seen one alive. More than one million of these armored creatures have been stolen from the wild in the past decade alone, vanishing into the illegal wildlife trade.",
+  "scenes": [
+    {
+      "narration": "Imagine an animal built like a living pinecone, wandering ancient forests under the cover of night. The pangolin wears a heavy coat of overlapping keratin scales. These scales cover its entire body, forming a nearly impenetrable defense against hungry predators in the wild.",
+      "visual": "Extreme close-up macro shot, low angle, dramatic side lighting revealing individual keratin scales on a resting pangolin in a dark, misty forest.",
+      "stock": "['pangolin', 'scales', 'forest wildlife']"
+    },
+    {
+      "narration": "When threatened, this gentle creature rolls into a tight, perfect sphere. Its sharp scales lock together to create a formidable shield against lions and leopards. Sadly, this evolutionary defense mechanism makes it devastatingly easy for human poachers to simply pick it up.",
+      "visual": "High-angle medium shot, harsh spotlight illuminating a pangolin curled into a defensive ball on dark forest soil.",
+      "stock": "['pangolin curled', 'wildlife defense', 'forest ground']"
+    },
+    {
+      "narration": "Inside that armored shell lies a specialized feeding machine. The pangolin has no teeth and relies entirely on an extraordinarily long, sticky tongue. This tongue anchors deep inside its pelvis, stretching out up to forty centimeters to harvest ants and termites from deep nests.",
+      "visual": "Macro profile shot, soft warm backlight, a pangolin extending its long tongue near a decaying wooden log.",
+      "stock": "['pangolin tongue', 'ant eater', 'wild animal feeding']"
+    },
+    {
+      "narration": "Despite holding protected status under international law, the underground market drives relentless demand. Poachers hunt pangolins for their meat, which is treated as a luxury delicacy, and for their scales, which are wrongly believed in traditional medicine to cure various ailments.",
+      "visual": "Wide angle, moody cinematic lighting, shadowy warehouse interior with ancient wooden crates stacked high in the background.",
+      "stock": "pangolin ['dark shadows', 'wooden crates', 'mysterious interior']"
+    },
+    {
+      "narration": "Conservation groups and wildlife rescue centers work tirelessly around the clock to rehabilitate confiscated pangolins. Most survivors arrive severely dehydrated, starved, and deeply traumatized from illegal transport containers, requiring intensive veterinary care before returning to safe habitats.",
+      "visual": "Close-up shot, soft indoor laboratory lighting, a gloved wildlife veterinarian gently examining a rescued pangolin.",
+      "stock": "pangolin ['vet animal care', 'wildlife rescue', 'veterinarian examining']"
+    },
+    {
+      "narration": "Without immediate global intervention, these extraordinary living relics face total extinction in the wild. Their silent disappearance would permanently rob our planet's ecosystems of a truly unique mammal that walked the Earth long before human history even began.",
+      "visual": "Low angle tracking shot, golden hour sunlight filtering through dense jungle canopy, a single pangolin walking into the shadows.",
+      "stock": "pangolin ['jungle path', 'wildlife walking', 'forest sunset']"
+    }
+  ],
+  "outro": "Will these armored wonders survive the modern world? Subscribe for more facts."
+}
