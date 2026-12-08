@@ -71,6 +71,7 @@ def run_video(niche, topic, resolution, dry_run, skip_upload, shorts=False):
     cmd = [
         sys.executable, "-u", str(ROOT / "pipeline.py"),
         "--topic", topic, "--niche", niche, "--resolution", resolution,
+        "--allow-fallback",
     ]
     if shorts:
         cmd.append("--shorts")
