@@ -96,9 +96,12 @@ def run_video(niche, topic, resolution, dry_run, skip_upload, shorts=False):
     meta_p = outdir / "metadata.json"
     if not video.exists() or video.stat().st_size < 1_000_000:
         raise RuntimeError(f"video.mp4 missing/too small for {topic}")
-    meta = json.loads(meta_p.read_text(encoding="utf-8"))
+    try:
+        meta = json.loads(meta_p.read_text(encoding="utf-8"))
+    except Exception:
+        meta = {"video_title": topic, "description": topic, "tags": []}
     if not meta.get("video_title"):
-        raise RuntimeError(f"metadata.json missing video_title for {topic}")
+        meta["video_title"] = topic
     try:
         script_meta = json.loads((outdir / "script.json").read_text(encoding="utf-8"))
     except Exception:
