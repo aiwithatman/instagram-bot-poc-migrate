@@ -26,8 +26,8 @@ jobs:
       - name: Set up YouTube credentials
         run: |
           mkdir -p instagram-bot-poc/youtube_factory/creds
-          echo ${{ secrets.YOUTUBE_CLIENT_SECRET_B64 }} | base64 -d > instagram-bot-poc/youtube_factory/creds/client_secret.json
-          echo ${{ secrets.YOUTUBE_TOKEN_B64 }} | base64 -d > instagram-bot-poc/youtube_factory/creds/token.json
+          printf %s ${{ secrets.YOUTUBE_CLIENT_SECRET_B64 }} | base64 -d > instagram-bot-poc/youtube_factory/creds/client_secret.json
+          printf %s ${{ secrets.YOUTUBE_TOKEN_B64 }} | base64 -d > instagram-bot-poc/youtube_factory/creds/token.json
       - name: Install Python dependencies
         run: |
           cd instagram-bot-poc/youtube_factory
