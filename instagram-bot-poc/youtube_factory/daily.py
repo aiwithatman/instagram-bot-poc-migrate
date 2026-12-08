@@ -104,10 +104,8 @@ def run_video(niche, topic, resolution, dry_run, skip_upload, shorts=False):
     except Exception:
         script_meta = {}
     if script_meta.get("fallback"):
-        raise RuntimeError(
-            "script.json is a GENERIC FALLBACK (Gemini was unavailable). "
-            "Refusing to upload - delete nothing, just retry later."
-        )
+        log("  [fallback script] uploading anyway (Gemini was unavailable)")
+
     log(f"  build ok in {time.time()-t0:.0f}s: {video.stat().st_size/1e6:.0f} MB, "
         f"title={meta['video_title'][:50]!r}")
 
