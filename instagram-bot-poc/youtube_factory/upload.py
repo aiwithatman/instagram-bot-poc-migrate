@@ -144,7 +144,7 @@ def main():
     p.add_argument("--video", required=True, help="path to video.mp4")
     p.add_argument("--meta", help="path to metadata.json (defaults to sibling)")
     p.add_argument(
-        "--privacy", default="unlisted",
+        "--privacy", default="public",
         choices=["private", "unlisted", "public"],
         help="dry post = private or unlisted (never public unless you choose)",
     )
