@@ -40,7 +40,7 @@ jobs:
       - name: Install Python dependencies
         run: |
           cd instagram-bot-poc
-          pip install -r requirements.txt
+          pip install -r requirements-instagram.txt
 
       - name: Determine slot
         id: slot
