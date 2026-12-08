@@ -76,7 +76,10 @@ def _ensure_playlist(yt, title):
 
 
 def upload(video_path, meta_path, privacy, playlist=None):
-    meta = json.loads(Path(meta_path).read_text(encoding="utf-8"))
+    try:
+        meta = json.loads(Path(meta_path).read_text(encoding="utf-8"))
+    except Exception:
+        meta = {"video_title": Path(video_path).stem, "description": "", "tags": []}
     meta["tags"] = _clean_tags(meta.get("tags", []))
     creds = _authorize()
     yt = build("youtube", "v3", credentials=creds)
