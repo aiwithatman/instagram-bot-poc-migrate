@@ -59,9 +59,11 @@ jobs:
 
       - name: Run Instagram Bot Batch
         env:
+          META_APP_ID: 27116434577979736
+          META_APP_SECRET: placeholder
           META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
-          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_USER_ID: ${{ vars.IG_USER_ID }}
           GRAPH_API_VERSION: v22.0
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           IMGBB_API_KEY: ${{ secrets.IMGBB_API_KEY }}
