@@ -164,11 +164,11 @@ def main():
         try:
             results[label] = run_video(niche, topic, args.resolution,
                                        args.dry_run, args.skip_upload, shorts=is_short)
-    except Exception as e:
-        import traceback
-        log(f"  ERROR [{label}] {type(e).__name__}: {e}")
-        log(traceback.format_exc())
-        failures.append(label)
+        except Exception as e:
+            import traceback
+            log(f"  ERROR [{label}] {type(e).__name__}: {e}")
+            log(traceback.format_exc())
+            failures.append(label)
 
     log("RUN SUMMARY: " + ", ".join(
         f"{k}={'https://youtu.be/'+str(v) if v else 'not uploaded'}"
