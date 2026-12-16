@@ -24,10 +24,44 @@ jobs:
           sudo apt-get install -y ffmpeg
 
       - name: Set up YouTube credentials
+        env:
+          YOUTUBE_CLIENT_SECRET_B64: ${{ secrets.YOUTUBE_CLIENT_SECRET_B64 }}
+          YOUTUBE_TOKEN_B64: ${{ secrets.YOUTUBE_TOKEN_B64 }}
         run: |
+          set -euo pipefail
+          if [ -z "$YOUTUBE_CLIENT_SECRET_B64" ]; then
+            echo "::error::YOUTUBE_CLIENT_SECRET_B64 is missing from GitHub Actions secrets."
+            exit 1
+          fi
+          if [ -z "$YOUTUBE_TOKEN_B64" ]; then
+            echo "::error::YOUTUBE_TOKEN_B64 is missing from GitHub Actions secrets."
+            exit 1
+          fi
+
           mkdir -p instagram-bot-poc/youtube_factory/creds
-          printf %s ${{ secrets.YOUTUBE_CLIENT_SECRET_B64 }} | base64 -d > instagram-bot-poc/youtube_factory/creds/client_secret.json
-          printf %s ${{ secrets.YOUTUBE_TOKEN_B64 }} | base64 -d > instagram-bot-poc/youtube_factory/creds/token.json
+          printf '%s' "$YOUTUBE_CLIENT_SECRET_B64" | base64 --decode > instagram-bot-poc/youtube_factory/creds/client_secret.json
+          printf '%s' "$YOUTUBE_TOKEN_B64" | base64 --decode > instagram-bot-poc/youtube_factory/creds/token.json
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          creds = Path("instagram-bot-poc/youtube_factory/creds")
+          for name in ("client_secret.json", "token.json"):
+              path = creds / name
+              try:
+                  data = json.loads(path.read_text(encoding="utf-8"))
+              except (OSError, json.JSONDecodeError) as exc:
+                  raise SystemExit(f"::error::{name} is empty or invalid JSON; update its base64 GitHub Actions secret.") from exc
+              if not isinstance(data, dict) or not data:
+                  raise SystemExit(f"::error::{name} must contain a non-empty JSON object.")
+
+          token = json.loads((creds / "token.json").read_text(encoding="utf-8"))
+          required = ("token", "refresh_token", "token_uri", "client_id", "client_secret")
+          missing = [key for key in required if not token.get(key)]
+          if missing:
+              raise SystemExit(f"::error::token.json is missing required OAuth fields: {', '.join(missing)}. Refresh the YouTube token and update YOUTUBE_TOKEN_B64.")
+          PY
+
       - name: Install Python dependencies
         run: |
           cd instagram-bot-poc/youtube_factory
@@ -49,4 +83,3 @@ jobs:
           name: youtube-factory-output
           path: instagram-bot-poc/youtube_factory/output/
           retention-days: 7
-
